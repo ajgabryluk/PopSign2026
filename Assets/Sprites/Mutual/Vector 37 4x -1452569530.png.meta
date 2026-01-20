@@ -1,0 +1,1651 @@
+fileFormatVersion: 2
+guid: c92685577c86e46f1af7d17142a27d1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7792230584596938847
+    second: Vector 37 4x -1452569530_0
+  - first:
+      213: -1728180477039245682
+    second: Vector 37 4x -1452569530_1
+  - first:
+      213: 5328729837852584533
+    second: Vector 37 4x -1452569530_2
+  - first:
+      213: -7285157498127813751
+    second: Vector 37 4x -1452569530_3
+  - first:
+      213: 5999694926156505936
+    second: Vector 37 4x -1452569530_4
+  - first:
+      213: 1578427525178445254
+    second: Vector 37 4x -1452569530_5
+  - first:
+      213: 7323525268054734351
+    second: Vector 37 4x -1452569530_6
+  - first:
+      213: -9195410898631639227
+    second: Vector 37 4x -1452569530_7
+  - first:
+      213: 902249358892311707
+    second: Vector 37 4x -1452569530_8
+  - first:
+      213: 4400908215542524273
+    second: Vector 37 4x -1452569530_9
+  - first:
+      213: -1972220348609263305
+    second: Vector 37 4x -1452569530_10
+  - first:
+      213: 1848060973571820228
+    second: Vector 37 4x -1452569530_11
+  - first:
+      213: 1214226737960073137
+    second: Vector 37 4x -1452569530_12
+  - first:
+      213: -5943475761922322386
+    second: Vector 37 4x -1452569530_13
+  - first:
+      213: 2663456855276386247
+    second: Vector 37 4x -1452569530_14
+  - first:
+      213: 8188457089033349565
+    second: Vector 37 4x -1452569530_15
+  - first:
+      213: -6677657508972395640
+    second: Vector 37 4x -1452569530_16
+  - first:
+      213: -1626894196118630238
+    second: Vector 37 4x -1452569530_17
+  - first:
+      213: 5407894998586411834
+    second: Vector 37 4x -1452569530_18
+  - first:
+      213: 2648770317496842845
+    second: Vector 37 4x -1452569530_19
+  - first:
+      213: 2786929248225276763
+    second: Vector 37 4x -1452569530_20
+  - first:
+      213: -446587611839006195
+    second: Vector 37 4x -1452569530_21
+  - first:
+      213: -3434436033086709559
+    second: Vector 37 4x -1452569530_22
+  - first:
+      213: -1061551640551109188
+    second: Vector 37 4x -1452569530_23
+  - first:
+      213: -4870057900558112998
+    second: Vector 37 4x -1452569530_24
+  - first:
+      213: 108689701731738759
+    second: Vector 37 4x -1452569530_25
+  - first:
+      213: -5760911942771982803
+    second: Vector 37 4x -1452569530_26
+  - first:
+      213: -4134493600165201695
+    second: Vector 37 4x -1452569530_27
+  - first:
+      213: 4425719969102157190
+    second: Vector 37 4x -1452569530_28
+  - first:
+      213: 4194286704319349998
+    second: Vector 37 4x -1452569530_29
+  - first:
+      213: -1992346952951788854
+    second: Vector 37 4x -1452569530_30
+  - first:
+      213: 6019607975653214483
+    second: Vector 37 4x -1452569530_31
+  - first:
+      213: 4156633031813446521
+    second: Vector 37 4x -1452569530_32
+  - first:
+      213: 6449887899601929538
+    second: Vector 37 4x -1452569530_33
+  - first:
+      213: 7730880742886322347
+    second: Vector 37 4x -1452569530_34
+  - first:
+      213: -8394056409240173652
+    second: Vector 37 4x -1452569530_35
+  - first:
+      213: 6533660303728290557
+    second: Vector 37 4x -1452569530_36
+  - first:
+      213: -1239876871793599554
+    second: Vector 37 4x -1452569530_37
+  - first:
+      213: -5559164962970152504
+    second: Vector 37 4x -1452569530_38
+  - first:
+      213: 5287565791374687826
+    second: Vector 37 4x -1452569530_39
+  - first:
+      213: 3930160702239097673
+    second: Vector 37 4x -1452569530_40
+  - first:
+      213: -3172186247758162387
+    second: Vector 37 4x -1452569530_41
+  - first:
+      213: -8169485980145151048
+    second: Vector 37 4x -1452569530_42
+  - first:
+      213: -7835615716235626939
+    second: Vector 37 4x -1452569530_43
+  - first:
+      213: 957048190448700399
+    second: Vector 37 4x -1452569530_44
+  - first:
+      213: 2976529150205006250
+    second: Vector 37 4x -1452569530_45
+  - first:
+      213: 3969278566195697737
+    second: Vector 37 4x -1452569530_46
+  - first:
+      213: -9194400047539327822
+    second: Vector 37 4x -1452569530_47
+  - first:
+      213: 200945098796919251
+    second: Vector 37 4x -1452569530_48
+  - first:
+      213: 9034791488554189938
+    second: Vector 37 4x -1452569530_49
+  - first:
+      213: -6876625341936297383
+    second: Vector 37 4x -1452569530_50
+  - first:
+      213: -306182992246163074
+    second: Vector 37 4x -1452569530_51
+  - first:
+      213: -6563903161722354355
+    second: Vector 37 4x -1452569530_52
+  - first:
+      213: 536510836614419418
+    second: Vector 37 4x -1452569530_53
+  - first:
+      213: -2749137291647806394
+    second: Vector 37 4x -1452569530_54
+  - first:
+      213: 2939394182979561288
+    second: Vector 37 4x -1452569530_55
+  - first:
+      213: -1098727507497064985
+    second: Vector 37 4x -1452569530_56
+  - first:
+      213: 4441533404030756800
+    second: Vector 37 4x -1452569530_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_0
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 2538
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af3a2d719f6cd390800000000000000
+      internalID: -7792230584596938847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 2554
+        width: 73
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e868f4e23054408e0800000000000000
+      internalID: -1728180477039245682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 2555
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a6a310e8373f940800000000000000
+      internalID: 5328729837852584533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 2503
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98371579adbe5ea90800000000000000
+      internalID: -7285157498127813751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_4
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2450
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053a5426fb2334350800000000000000
+      internalID: 5999694926156505936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2383
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc5f5a873b7e510800000000000000
+      internalID: 1578427525178445254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2307
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06fff9fd6362a560800000000000000
+      internalID: 7323525268054734351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2227
+        width: 23
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f3e4fc186536080800000000000000
+      internalID: -9195410898631639227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_8
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2149
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94a997f20f658c00800000000000000
+      internalID: 902249358892311707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_9
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2077
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179a28c74ba231d30800000000000000
+      internalID: 4400908215542524273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_10
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2017
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739095eca0441a4e0800000000000000
+      internalID: -1972220348609263305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_11
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1972
+        width: 58
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cac20df9a1a5a910800000000000000
+      internalID: 1848060973571820228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_12
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1946
+        width: 62
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b734e0f8ccc9d010800000000000000
+      internalID: 1214226737960073137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_13
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1941
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20d97fc848848da0800000000000000
+      internalID: -5943475761922322386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_14
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1941
+        width: 60
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7f355f5ef76f420800000000000000
+      internalID: 2663456855276386247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_15
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1941
+        width: 60
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9ac52965e33a170800000000000000
+      internalID: 8188457089033349565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_16
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1940
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8830bf510e13453a0800000000000000
+      internalID: -6677657508972395640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_17
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1929
+        width: 63
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a05439295c1c69e0800000000000000
+      internalID: -1626894196118630238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_18
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1905
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bca5559d3bc0b40800000000000000
+      internalID: 5407894998586411834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_19
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1866
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a7ff9e19252c420800000000000000
+      internalID: 2648770317496842845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_20
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1816
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b533d9ea2692da620800000000000000
+      internalID: 2786929248225276763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_21
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1755
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0afe33eee66dc9f0800000000000000
+      internalID: -446587611839006195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_22
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1685
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0a014df9e6650d0800000000000000
+      internalID: -3434436033086709559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1608
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdc732486c9441f0800000000000000
+      internalID: -1061551640551109188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_24
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1528
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1726a164241a6cb0800000000000000
+      internalID: -4870057900558112998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_25
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1445
+        width: 22
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784a67635b4228100800000000000000
+      internalID: 108689701731738759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_26
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1363
+        width: 30
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e35c45c112d00b0800000000000000
+      internalID: -5760911942771982803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_27
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1284
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8f604e9f35f96c0800000000000000
+      internalID: -4134493600165201695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_28
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1210
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685dfa90dd05b6d30800000000000000
+      internalID: 4425719969102157190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_29
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1145
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee449190989153a30800000000000000
+      internalID: 4194286704319349998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_30
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1089
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca0aff8003c954e0800000000000000
+      internalID: -1992346952951788854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_31
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1012
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3190be38f81f98350800000000000000
+      internalID: 6019607975653214483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_32
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1044
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b35ea38b35fa930800000000000000
+      internalID: 4156633031813446521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_33
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 960
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2450dd82fda928950800000000000000
+      internalID: 6449887899601929538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_34
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 981
+        width: 61
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0b5a0631b994b60800000000000000
+      internalID: 7730880742886322347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_35
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 990
+        width: 60
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca306ae5b22528b80800000000000000
+      internalID: -8394056409240173652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_36
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 991
+        width: 58
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfaabceed693caa50800000000000000
+      internalID: 6533660303728290557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_37
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 991
+        width: 80
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb1583ed821bcee0800000000000000
+      internalID: -1239876871793599554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_38
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 995
+        width: 63
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1dd5e7be0e9d2b0800000000000000
+      internalID: -5559164962970152504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_39
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 884
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e35619215316940800000000000000
+      internalID: 5287565791374687826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_40
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 927
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9434927f55cba8630800000000000000
+      internalID: 3930160702239097673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_41
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 831
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26def42a612af3d0800000000000000
+      internalID: -3172186247758162387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_42
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 770
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b31aebe8c720ae80800000000000000
+      internalID: -8169485980145151048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_43
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 702
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546be4d550d424390800000000000000
+      internalID: -7835615716235626939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_44
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 629
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb00a0324e184d00800000000000000
+      internalID: 957048190448700399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_45
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 553
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa19095ed71ce4920800000000000000
+      internalID: 2976529150205006250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9489aa863d5b51730800000000000000
+      internalID: 3969278566195697737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_47
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 398
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc659beedde66080800000000000000
+      internalID: -9194400047539327822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_48
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 323
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d96521b086e9c200800000000000000
+      internalID: 200945098796919251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_49
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 252
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274cefe8df6026d70800000000000000
+      internalID: 9034791488554189938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_50
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 187
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a10787fa15190a0800000000000000
+      internalID: -6876625341936297383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_51
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 130
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79b6e6d03830cbf0800000000000000
+      internalID: -306182992246163074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_52
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 82
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45c979f9d458e4a0800000000000000
+      internalID: -6563903161722354355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_53
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 44
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3dc8a63c1127700800000000000000
+      internalID: 536510836614419418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_54
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 17
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6449d84e23a19d9d0800000000000000
+      internalID: -2749137291647806394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_55
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2
+        width: 61
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847a8539f63dac820800000000000000
+      internalID: 2939394182979561288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_56
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 0
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5efaa372980c0f0800000000000000
+      internalID: -1098727507497064985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vector 37 4x -1452569530_57
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 0
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7e845491f73ad30800000000000000
+      internalID: 4441533404030756800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vector 37 4x -1452569530_0: -7792230584596938847
+      Vector 37 4x -1452569530_1: -1728180477039245682
+      Vector 37 4x -1452569530_10: -1972220348609263305
+      Vector 37 4x -1452569530_11: 1848060973571820228
+      Vector 37 4x -1452569530_12: 1214226737960073137
+      Vector 37 4x -1452569530_13: -5943475761922322386
+      Vector 37 4x -1452569530_14: 2663456855276386247
+      Vector 37 4x -1452569530_15: 8188457089033349565
+      Vector 37 4x -1452569530_16: -6677657508972395640
+      Vector 37 4x -1452569530_17: -1626894196118630238
+      Vector 37 4x -1452569530_18: 5407894998586411834
+      Vector 37 4x -1452569530_19: 2648770317496842845
+      Vector 37 4x -1452569530_2: 5328729837852584533
+      Vector 37 4x -1452569530_20: 2786929248225276763
+      Vector 37 4x -1452569530_21: -446587611839006195
+      Vector 37 4x -1452569530_22: -3434436033086709559
+      Vector 37 4x -1452569530_23: -1061551640551109188
+      Vector 37 4x -1452569530_24: -4870057900558112998
+      Vector 37 4x -1452569530_25: 108689701731738759
+      Vector 37 4x -1452569530_26: -5760911942771982803
+      Vector 37 4x -1452569530_27: -4134493600165201695
+      Vector 37 4x -1452569530_28: 4425719969102157190
+      Vector 37 4x -1452569530_29: 4194286704319349998
+      Vector 37 4x -1452569530_3: -7285157498127813751
+      Vector 37 4x -1452569530_30: -1992346952951788854
+      Vector 37 4x -1452569530_31: 6019607975653214483
+      Vector 37 4x -1452569530_32: 4156633031813446521
+      Vector 37 4x -1452569530_33: 6449887899601929538
+      Vector 37 4x -1452569530_34: 7730880742886322347
+      Vector 37 4x -1452569530_35: -8394056409240173652
+      Vector 37 4x -1452569530_36: 6533660303728290557
+      Vector 37 4x -1452569530_37: -1239876871793599554
+      Vector 37 4x -1452569530_38: -5559164962970152504
+      Vector 37 4x -1452569530_39: 5287565791374687826
+      Vector 37 4x -1452569530_4: 5999694926156505936
+      Vector 37 4x -1452569530_40: 3930160702239097673
+      Vector 37 4x -1452569530_41: -3172186247758162387
+      Vector 37 4x -1452569530_42: -8169485980145151048
+      Vector 37 4x -1452569530_43: -7835615716235626939
+      Vector 37 4x -1452569530_44: 957048190448700399
+      Vector 37 4x -1452569530_45: 2976529150205006250
+      Vector 37 4x -1452569530_46: 3969278566195697737
+      Vector 37 4x -1452569530_47: -9194400047539327822
+      Vector 37 4x -1452569530_48: 200945098796919251
+      Vector 37 4x -1452569530_49: 9034791488554189938
+      Vector 37 4x -1452569530_5: 1578427525178445254
+      Vector 37 4x -1452569530_50: -6876625341936297383
+      Vector 37 4x -1452569530_51: -306182992246163074
+      Vector 37 4x -1452569530_52: -6563903161722354355
+      Vector 37 4x -1452569530_53: 536510836614419418
+      Vector 37 4x -1452569530_54: -2749137291647806394
+      Vector 37 4x -1452569530_55: 2939394182979561288
+      Vector 37 4x -1452569530_56: -1098727507497064985
+      Vector 37 4x -1452569530_57: 4441533404030756800
+      Vector 37 4x -1452569530_6: 7323525268054734351
+      Vector 37 4x -1452569530_7: -9195410898631639227
+      Vector 37 4x -1452569530_8: 902249358892311707
+      Vector 37 4x -1452569530_9: 4400908215542524273
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

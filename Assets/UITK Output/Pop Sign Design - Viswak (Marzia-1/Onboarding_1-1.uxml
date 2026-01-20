@@ -1,0 +1,39 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xmlns:ui="UnityEngine.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" editor-extension-mode="False">
+    <Style src="project://database/Assets/UITK%20Output/Pop%20Sign%20Design%20-%20Viswak%20(Marzia-1/PopSignDesignVis_Style_1.uss?fileID=7433441132597879392&amp;guid=0e723547c57a04d158d6e5e2c22ebcbc&amp;type=3#PopSignDesignVis_Style_1" />
+    <ui:VisualElement name="Onboarding" class="style-Sign-Practice-1691058981" style="position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 393px; height: 852px; overflow: hidden;">
+        <ui:VisualElement name="Time-indicator" class="style-Frame-482-1836415433" style="position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 393px; height: 46px; overflow: hidden; background-image: url(&quot;project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png?fileID=21300000&amp;guid=9bb0af901f5c2456a8460583a4a4db19&amp;type=3#Time indicator 4x 1805044859&quot;);" />
+        <fcu:GapContainer xmlns:fcu="DA_Assets.FCU" name="Fixed-Length-Button" gap-X="10" class="style-Primary-Medium-Button-1808122131" style="padding-left: 116px; padding-right: 116px; padding-top: 16px; padding-bottom: 16px; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 25px; top: 730px; right: auto; bottom: auto; width: 343px; height: 68px; overflow: hidden;">
+            <ui:Label name="Button" text="Continue" class="style-Button-951496188" style="position: relative; width: 111px; height: 36px; overflow: visible;" />
+        </fcu:GapContainer>
+        <ui:VisualElement name="Frame-479" class="style-Frame-482-1836415433" style="position: absolute; left: 0; top: 109px; right: auto; bottom: auto; width: 393px; height: 586px; overflow: hidden;">
+            <fcu:GapContainer xmlns:fcu="DA_Assets.FCU" name="Indicators" gap-X="8" class="style-Frame-482-1836415433" style="padding-left: 16px; padding-right: 16px; padding-top: 16px; padding-bottom: 16px; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 161px; top: 526px; right: auto; bottom: auto; width: 72px; height: 40px; overflow: visible;">
+                <ui:VisualElement name="Ellipse-1" class="style-Ellipse-1-399240722" style="position: relative; width: 8px; height: 8px; overflow: visible;" />
+                <ui:VisualElement name="Ellipse-2" class="style-Ellipse-2-399240722" style="position: relative; width: 8px; height: 8px; overflow: visible;" />
+                <ui:VisualElement name="Ellipse-3" class="style-Ellipse-2-399240722" style="position: relative; width: 8px; height: 8px; overflow: visible;" />
+            </fcu:GapContainer>
+            <ui:VisualElement name="Frame-478" class="style-Frame-482-1836415433" style="position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 1179px; height: 526px; overflow: hidden;">
+                <ui:VisualElement name="Frame-475" class="style-Frame-482-1836415433" style="position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 393px; height: 526px; overflow: hidden;">
+                    <ui:VisualElement name="Group-481537" class="style-Frame-482-1836415433" style="position: absolute; left: 37px; top: 0; right: auto; bottom: auto; width: 320px; height: 475px; overflow: visible;">
+                        <ui:VisualElement name="Group-481532" class="style-Frame-482-1836415433" style="position: absolute; left: 15px; top: 0; right: auto; bottom: auto; width: 306px; height: 307px; overflow: visible; background-image: url(&quot;project://database/Assets/Sprites/Onboarding/Group%20481532%204x%20-1700156446.png?fileID=21300000&amp;guid=a47f7e7c114154804aa065db024a56ed&amp;type=3#Group 481532 4x -1700156446&quot;);" />
+                        <ui:Label name="Bond-with-Your-C" text="Bond with Your Child Through ASL" class="style-Bond-with-Your-C-2023777811" style="position: absolute; left: 38px; top: 340px; right: auto; bottom: auto; width: 247px; height: 58px; overflow: visible;" />
+                        <ui:Label name="Learn-to-sign-an" text=" Learn to sign and communicate with your little one in a way that strengthens your connection." class="style-Learn-to-sign-an-1791916864" style="position: absolute; left: 0; top: 409px; right: auto; bottom: auto; width: 305px; height: 66px; overflow: visible;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Frame-476" class="style-Frame-482-1836415433" style="position: absolute; left: 393px; top: 0; right: auto; bottom: auto; width: 393px; height: 526px; overflow: hidden;">
+                    <ui:VisualElement name="Group-481537" class="style-Frame-482-1836415433" style="position: absolute; left: 37px; top: 340px; right: auto; bottom: auto; width: 305px; height: 135px; overflow: visible;">
+                        <ui:Label name="Signing-Sweet-Dr" text="Signing &#10;Sweet Dreams " class="style-Bond-with-Your-C-2023777811" style="position: absolute; left: 38px; top: 0; right: auto; bottom: auto; width: 247px; height: 58px; overflow: visible;" />
+                        <ui:Label name="Master-essential" text="Master essential bedtime phrases to create a comforting nighttime routine with your child." class="style-Learn-to-sign-an-1791916864" style="position: absolute; left: 0; top: 69px; right: auto; bottom: auto; width: 305px; height: 66px; overflow: visible;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Group-481533" class="style-Frame-482-1836415433" style="position: absolute; left: -2166px; top: 556px; right: auto; bottom: auto; width: 364px; height: 313px; overflow: visible; background-image: url(&quot;project://database/Assets/Sprites/Onboarding/Group%20481533%204x%201223795404.png?fileID=21300000&amp;guid=27f519b38e1fa4063884cb7fa95cd86b&amp;type=3#Group 481533 4x 1223795404&quot;);" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Frame-477" class="style-Frame-482-1836415433" style="position: absolute; left: 786px; top: 0; right: auto; bottom: auto; width: 393px; height: 526px; overflow: hidden;">
+                    <ui:VisualElement name="Group-481537" class="style-Frame-482-1836415433" style="position: absolute; left: 37px; top: 340px; right: auto; bottom: auto; width: 305px; height: 135px; overflow: visible;">
+                        <ui:Label name="Learn-ASL-Throug" text="Learn ASL Through Play!" class="style-Bond-with-Your-C-2023777811" style="position: absolute; left: 38px; top: 0; right: auto; bottom: auto; width: 247px; height: 58px; overflow: visible;" />
+                        <ui:Label name="Have-fun-with-in" text="Have fun with interactive games that make mastering sign language easy, exciting, and engaging" class="style-Learn-to-sign-an-1791916864" style="position: absolute; left: 0; top: 69px; right: auto; bottom: auto; width: 305px; height: 66px; overflow: visible;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="Group-481534" class="style-Frame-482-1836415433" style="position: absolute; left: -2559px; top: 556px; right: auto; bottom: auto; width: 281px; height: 294px; overflow: visible; background-image: url(&quot;project://database/Assets/Sprites/Onboarding/Group%20481534%204x%20-796519259.png?fileID=21300000&amp;guid=83790a30d59af4a86b7b82ecd78a3cf0&amp;type=3#Group 481534 4x -796519259&quot;);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

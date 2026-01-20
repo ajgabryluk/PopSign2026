@@ -1,0 +1,2591 @@
+.style-Profile-Creation-477834973 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Bold.ttf);
+    font-size: 48px;
+}
+
+.style-Sample-game-Practice-signs-251575614 {
+    background-color: rgb(240, 247, 246);
+}
+
+.style-Frame-482-1836415433 {
+}
+
+.style-Arrow-Arrow-Left-LG-904275181 {
+    -unity-background-image-tint-color: rgb(0, 0, 0);
+}
+
+.style-Page-Heading-501404531 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Secondary-Small-Button-1202750683 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-color: rgb(62, 62, 62);
+    border-right-color: rgb(62, 62, 62);
+    border-top-color: rgb(62, 62, 62);
+    border-bottom-color: rgb(62, 62, 62);
+}
+
+.style-Button-489512251 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Fixed-Length-Button-570104537 {
+    background-color: rgb(63, 187, 179);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Button-581173354 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Frame-455-913457081 {
+    background-color: rgb(195, 234, 231);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Frame-454-1732573760 {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.style-Group-481529-1104237611 {
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+}
+
+.style-Where-1842476071 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 51, 48);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Vector-366316631 {
+    -unity-background-image-tint-color: rgb(47, 140, 134);
+}
+
+.style-Arrow-Chevron-Left-1558610420 {
+    -unity-background-image-tint-color: rgb(12, 35, 34);
+}
+
+.style-Ellipse-79-589984046 {
+    background-color: rgb(47, 140, 134);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Ellipse-80-589984046 {
+    background-color: rgb(195, 234, 231);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Sign-Practice-1691058981 {
+    background-color: rgb(255, 255, 255);
+}
+
+.style-Frame-455-415254235 {
+    background-color: rgb(255, 234, 176);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Where-653654727 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Vector-1598867725 {
+    -unity-background-image-tint-color: rgb(255, 186, 0);
+}
+
+.style-Primary-Medium-Button-1808122131 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Button-129623534 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 20px;
+}
+
+.style-Explore-other-Ca-704072536 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Frame-515-23463501 {
+    background-color: rgb(255, 248, 230);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-color: rgb(62, 62, 62);
+    border-right-color: rgb(62, 62, 62);
+    border-top-color: rgb(62, 62, 62);
+    border-bottom-color: rgb(62, 62, 62);
+}
+
+.style-Can-1668095918 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Warning-Circle-Check-729675143 {
+    -unity-background-image-tint-color: rgb(69, 51, 0);
+}
+
+.style-Rectangle-27-1999526268 {
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.style-Vector-1773750088 {
+    background-color: rgba(62, 62, 62, 0);
+}
+
+.style-Rectangle-6753-737130814 {
+    background-color: rgba(255, 186, 0, 0);
+}
+
+.style-Dictionary-1835443097 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 12px;
+}
+
+.style-Stories-210965615 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Category-1702282960 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Colors-619434551 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Frame-529-439216625 {
+    background-color: rgba(195, 234, 231, 0.20);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Frame-535-793392359 {
+    background-color: rgb(63, 187, 179);
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.style-One-147595249 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Frame-537-1034646003 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.style-S-774616996 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Classifier-1226969261 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Learn-more-about-1491882460 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 16px;
+}
+
+.style-What-are-Classif-568018958 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 20px;
+}
+
+.style-Try-signing-the-194658623 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Rectangle-6760-1725438021 {
+    background-color: rgb(19, 19, 19);
+}
+
+.style-Congratulations-1924376847 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(90, 182, 167);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Great-Job-Lets-c-1059804129 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(79, 187, 164);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Star-30-1902487784 {
+    background-color: rgba(255, 174, 0, 0);
+}
+
+.style-Instead-of-follo-1945303181 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Rectangle-6715-1849139630 {
+    background-color: rgba(79, 187, 164, 0.20);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-S-1846424356 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(218, 82, 82);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-V-2140260740 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(16, 125, 102);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-O-1220065444 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(23, 61, 186);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-English-Sentence-39044992 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 16px;
+}
+
+.style-What-is-the-phra-2010367397 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(8, 14, 30);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Frame-434-271640678 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-color: rgb(62, 62, 62);
+    border-right-color: rgb(62, 62, 62);
+    border-top-color: rgb(62, 62, 62);
+    border-bottom-color: rgb(62, 62, 62);
+}
+
+.style-Frame-523-547765714 {
+    background-color: rgb(63, 187, 179);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Why-539374606 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Frame-525-14956616 {
+    background-color: rgb(240, 247, 246);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Tertiary-Small-Button-556627277 {
+    border-top-left-radius: 17px;
+    border-top-right-radius: 17px;
+    border-bottom-right-radius: 17px;
+    border-bottom-left-radius: 17px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(62, 62, 62);
+    border-right-color: rgb(62, 62, 62);
+    border-top-color: rgb(62, 62, 62);
+    border-bottom-color: rgb(62, 62, 62);
+}
+
+.style-Fixed-Length-Button-37522912 {
+    background-color: rgb(202, 202, 202);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+}
+
+.style-Button-479875698 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(118, 115, 112);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Frame-526-79269406 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Correct-Answer-2114047005 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(47, 140, 134);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Frame-522-1311775014 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+    border-bottom-left-radius: 9px;
+}
+
+.style-What-1279676533 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 12px;
+}
+
+.style-Frame-530-1440751019 {
+    background-color: rgb(240, 247, 246);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(90, 182, 167);
+    border-right-color: rgb(90, 182, 167);
+    border-top-color: rgb(90, 182, 167);
+    border-bottom-color: rgb(90, 182, 167);
+}
+
+.style-Frame-534-2083662794 {
+    background-color: rgb(245, 173, 18);
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.style-Sign-the-Word-Sh-180379234 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Rectangle-6777-1390981029 {
+    background-color: rgb(0, 0, 0);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.style-Frame-528-433498221 {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(90, 182, 167);
+    border-right-color: rgb(90, 182, 167);
+    border-top-color: rgb(90, 182, 167);
+    border-bottom-color: rgb(90, 182, 167);
+}
+
+.style-Dad-1620534813 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Fixed-Length-Button-1093352638 {
+    background-color: rgb(249, 182, 182);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Button-102419812 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(117, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Wrong-Answer-1889325021 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(162, 55, 55);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Button-951496188 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Ellipse-1-399240722 {
+    background-color: rgb(69, 51, 0);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Ellipse-2-399240722 {
+    background-color: rgb(196, 196, 196);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Bond-with-Your-C-2023777811 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Learn-to-sign-an-1791916864 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Button-134829180 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Rectangle-6761-82318225 {
+    background-color: rgba(255, 241, 204, 0);
+}
+
+.style-Rectangle-6762-1746539074 {
+    background-color: rgba(241, 241, 241, 0);
+}
+
+.style-Frame-486-1424153632 {
+    background-color: rgb(219, 219, 219);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 4px;
+    border-right-width: 4px;
+    border-top-width: 4px;
+    border-bottom-width: 4px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+}
+
+.style-Ellipse-32-1566131540 {
+    background-color: rgba(68, 68, 68, 0);
+}
+
+.style-Subtract-339314747 {
+    background-color: rgba(159, 159, 159, 0);
+}
+
+.style-SIGN-A-MOLE-195236586 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(88, 88, 88);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Chilanka-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-Sign-a-Mole-1751918255 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(94, 94, 94);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Rectangle-6763-1608340394 {
+    background-color: rgba(69, 51, 0, 0);
+}
+
+.style-Frame-487-502658677 {
+    background-color: rgb(228, 228, 228);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 4px;
+    border-right-width: 4px;
+    border-top-width: 4px;
+    border-bottom-width: 4px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+}
+
+.style-SignBeats-1900124573 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(114, 114, 114);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Freckle%20Face-Regular.ttf);
+    font-size: 63px;
+}
+
+.style-Sign-Beats-586502983 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(51, 51, 51);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Frame-485-2028069920 {
+    background-color: rgba(219, 232, 230, 0);
+}
+
+.style-Bubble-Pop-1815227123 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Ellipse-79-589984046 {
+    background-color: rgb(230, 167, 0);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Ellipse-80-589984046 {
+    background-color: rgb(255, 234, 176);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Frame-543-39910082 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 71px;
+    border-top-right-radius: 71px;
+    border-bottom-right-radius: 71px;
+    border-bottom-left-radius: 71px;
+}
+
+.style-GameObject-110311457-1212938144 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(47, 140, 134);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 46px;
+}
+
+.style-Review-Complete-848959697 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(47, 140, 134);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Frame-663-38789957 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-This-is-a-score-479166197 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-April-1-2025-1538463667 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(47, 140, 134);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-S-652090874 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(152, 167, 178);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    font-size: 17px;
+}
+
+.style-T-943957076 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(152, 167, 178);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    font-size: 17px;
+}
+
+.style-Rectangle-17-1764914345 {
+    background-color: rgb(195, 234, 231);
+    border-top-left-radius: 13px;
+    border-top-right-radius: 13px;
+    border-bottom-right-radius: 13px;
+    border-bottom-left-radius: 13px;
+}
+
+.style-Rectangle-1446-110097649 {
+    background-color: rgb(63, 187, 179);
+    border-top-left-radius: 13px;
+    border-top-right-radius: 13px;
+    border-bottom-right-radius: 13px;
+    border-bottom-left-radius: 13px;
+}
+
+.style-Rectangle-1452-1337894753 {
+    background-color: rgba(20, 147, 255, 0);
+}
+
+.style-GameObject-110311539-991139416 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(63, 187, 179);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    font-size: 12px;
+}
+
+.style-Back-1684070531 {
+    background-color: rgb(195, 234, 231);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-top-width: 3px;
+    border-bottom-width: 3px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+}
+
+.style-Dad-1058204061 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 51, 48);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Arrow-Arrow-Reload-02-691874957 {
+    -unity-background-image-tint-color: rgb(0, 51, 48);
+}
+
+.style-Frame-454-772311410 {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.style-Dad-736573231 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 51, 48);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Placeholder-Text-246034838 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(143, 143, 143);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Frame-459-1509403959 {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(69, 51, 0);
+    border-right-color: rgb(69, 51, 0);
+    border-top-color: rgb(69, 51, 0);
+    border-bottom-color: rgb(69, 51, 0);
+}
+
+.style-Frame-485-1665135304 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.style-How-to-play-1371331114 {
+    background-color: rgb(229, 240, 236);
+}
+
+.style-moves-left-82077095 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(5, 131, 109);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Jaldi-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-Ellipse-5-51271662 {
+    background-color: rgb(138, 138, 138);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Dad-1773433603 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Jaldi-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-magnifier-content-1-75-1215239891 {
+    background-color: rgb(245, 245, 245);
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 2px;
+    border-bottom-width: 2px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+}
+
+.style-Rectangle-10-1951553559 {
+    background-color: rgb(217, 217, 217);
+    border-top-left-radius: 33px;
+    border-top-right-radius: 33px;
+    border-bottom-right-radius: 33px;
+    border-bottom-left-radius: 33px;
+}
+
+.style-Ellipse-2-561133512 {
+    background-color: rgb(217, 217, 217);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Star-6-525503239 {
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    border-top-width: 5px;
+    border-bottom-width: 5px;
+    border-left-color: rgb(217, 217, 217);
+    border-right-color: rgb(217, 217, 217);
+    border-top-color: rgb(217, 217, 217);
+    border-bottom-color: rgb(217, 217, 217);
+}
+
+.style-moves-left-1990683703 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(5, 131, 109);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Jaldi-Regular.ttf);
+    font-size: 42px;
+}
+
+.style-Dad-2029553161 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Jaldi-Regular.ttf);
+    font-size: 28px;
+}
+
+.style-Rectangle-6687-958904301 {
+    background-color: rgb(217, 217, 217);
+}
+
+.style-magnifier-shape-344235716 {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.style-Rectangle-10-599473975 {
+    background-color: rgb(0, 0, 0);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.style-Rectangle-23-1697456687 {
+    background-color: rgb(105, 180, 153);
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+.style-Rectangle-24-739999177 {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+}
+
+.style-Ellipse-13-502370136 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Star-9-1207857553 {
+    background-color: rgba(254, 209, 30, 0);
+}
+
+.style-GameObject-110310555-436608894 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Jua-Regular.ttf);
+    font-size: 24px;
+}
+
+.style-Background-1042244149 {
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.style-Rectangle-6691-1641937213 {
+    background-color: rgb(90, 182, 167);
+    border-top-left-radius: 37px;
+    border-top-right-radius: 37px;
+    border-bottom-right-radius: 37px;
+    border-bottom-left-radius: 37px;
+}
+
+.style-Continue-951496188 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-Music-1166608268 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 20px;
+}
+
+.style-Frame-471-337715345 {
+    background-color: rgba(90, 182, 167, 0);
+}
+
+.style-Great-Job-1162742268 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 186, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Bold.ttf);
+    font-size: 48px;
+}
+
+.style-Frame-502-484548196 {
+    background-color: rgba(255, 255, 255, 0.80);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-P-D-Eastman-833640123 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Vector-18-1196403072 {
+    -unity-background-image-tint-color: rgb(188, 188, 188);
+}
+
+.style-Frame-485-304327895 {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(62, 62, 62);
+    border-right-color: rgb(62, 62, 62);
+    border-top-color: rgb(62, 62, 62);
+    border-bottom-color: rgb(62, 62, 62);
+}
+
+.style-Sub-Menu-370356978 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(155, 152, 148);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Frame-444-854152021 {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+.style-Book-Name-340121356 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Author-Name-1104055521 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Author-Name-1366732044 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Union-157354167 {
+    background-color: rgba(202, 202, 202, 0);
+}
+
+.style-Unlocks-after-Le-1098631598 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 12px;
+}
+
+.style-Frame-448-1204268770 {
+    background-color: rgba(255, 186, 0, 0.20);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(69, 51, 0);
+    border-right-color: rgb(69, 51, 0);
+    border-top-color: rgb(69, 51, 0);
+    border-bottom-color: rgb(69, 51, 0);
+}
+
+.style-GameObject-1103108533195846-916660409 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-right;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Big-Dog-Little-D-1630036553 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 20px;
+}
+
+.style-Phrases-1964134936 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-What-is-that-Dog-1146557808 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-What-is-that-Dog-327259709 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(155, 152, 148);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Interface-Lock-446687530 {
+    -unity-background-image-tint-color: rgb(155, 152, 148);
+}
+
+.style-Group-738455864 {
+    -unity-background-image-tint-color: rgb(90, 182, 167);
+}
+
+.style-Rectangle-6755-1421174614 {
+    background-color: rgba(63, 187, 179, 0);
+}
+
+.style-Vector-961246900 {
+    background-color: rgba(12, 35, 34, 0);
+}
+
+.style-Quiz-1473435999 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 12px;
+}
+
+.style-Profile-creation-21-1557508071 {
+    background-color: rgb(174, 221, 255);
+}
+
+.style-Rectangle-6720-794816637 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    border-bottom-right-radius: 32px;
+    border-bottom-left-radius: 32px;
+}
+
+.style-Vector-48-175066768 {
+    -unity-background-image-tint-color: rgb(102, 221, 152);
+}
+
+.style-GameObject-110391355337511-328929936 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(96, 56, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 36px;
+}
+
+.style-GameObject-110391365337517-844830128 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(186, 186, 186);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 36px;
+}
+
+.style-Squircle-554406426 {
+    background-color: rgba(85, 53, 156, 0);
+}
+
+.style-AI-400557102 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(147, 1, 242);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-ExtraBold.ttf);
+    font-size: 13px;
+}
+
+.style-GameObject-110391375387019-327155744 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(71, 22, 137);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 30px;
+}
+
+.style-Vector-1109223296 {
+    background-color: rgba(147, 1, 242, 0);
+}
+
+.style-BOOK-1513885889 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(197, 46, 123);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 13px;
+}
+
+.style-GameObject-110391385337541-1369160221 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(197, 46, 123);
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Squircle-1815917417 {
+    -unity-background-image-tint-color: rgb(133, 133, 133);
+}
+
+.style-AI-1048188400 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(186, 186, 186);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-ExtraBold.ttf);
+    font-size: 13px;
+}
+
+.style-GameObject-110391395337480-569024672 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(186, 186, 186);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 30px;
+}
+
+.style-Vector-1795967383 {
+    background-color: rgba(186, 186, 186, 0);
+}
+
+.style-Vector-7-659666648 {
+    -unity-background-image-tint-color: rgb(217, 217, 217);
+}
+
+.style-Signs-Learnt-676779592 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(116, 58, 7);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-SemiBold.ttf);
+    font-size: 11px;
+}
+
+.style-GameObject-11039184-1025969333 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(116, 58, 7);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 11px;
+}
+
+.style-Rectangle-6723-1394014083 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 11px;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 11px;
+}
+
+.style-Vector-1977477919 {
+    background-color: rgba(243, 85, 0, 0);
+}
+
+.style-GameObject-11039193-413226889 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-SemiBold.ttf);
+    font-size: 11px;
+}
+
+.style-GameObject-11039200-1770871565 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 11px;
+}
+
+.style-Book-936257647 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 97, 81);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-SemiBold.ttf);
+    font-size: 11px;
+}
+
+.style-Rectangle-6786-886865105 {
+    background-color: rgba(0, 0, 0, 0.30);
+}
+
+.style-AI-Production-Le-1176960104 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Learn-to-make-si-1048214631 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-DAD-725644823 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 32px;
+}
+
+.style-Sign-of-the-day-1467894505 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Rectangle-6715-749195539 {
+    background-color: rgba(255, 186, 0, 0.10);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Rectangle-6716-190332189 {
+    background-color: rgb(255, 234, 176);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+}
+
+.style-Frame-448-31440834 {
+    background-color: rgba(255, 186, 0, 0.20);
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+    border-bottom-left-radius: 11px;
+}
+
+.style-GameObject-11039261-948216497 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(12, 35, 34);
+    white-space: nowrap;
+    -unity-text-align: upper-right;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 11px;
+}
+
+.style-Big-Dog-Little-D-1537949214 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-SemiBold.ttf);
+    font-size: 18px;
+}
+
+.style-P-D-Eastman-439626389 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 14px;
+}
+
+.style-Points-1798751404 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 12px;
+}
+
+.style-pts-278598692 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(47, 140, 134);
+    white-space: nowrap;
+    -unity-text-align: upper-right;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Gary-Lee-1981862861 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-pts-278598692 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-right;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-Gary-Lee-1794824942 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Ellipse-15-442598738 {
+    background-color: rgb(255, 186, 0);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-Ellipse-16-442598738 {
+    background-color: rgb(255, 248, 230);
+    border-top-left-radius: 10000px;
+    border-top-right-radius: 10000px;
+    border-bottom-right-radius: 10000px;
+    border-bottom-left-radius: 10000px;
+}
+
+.style-M-398368389 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 15px;
+}
+
+.style-GameObject-11039298-912783959 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 20px;
+}
+
+.style-Learn-to-sign-ri-833603346 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(8, 14, 30);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Notice-the-furro-957724733 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(157, 157, 157);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 16px;
+}
+
+.style-App-Settings-1934798000 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(69, 51, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 16px;
+}
+
+.style-Personal-Informa-1737215792 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(64, 64, 64);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 16px;
+}
+
+.style-Your-account-inf-639444811 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(153, 153, 153);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-icon-next-1539717218 {
+    -unity-background-image-tint-color: rgb(64, 64, 64);
+}
+
+.style-Menu-474697710 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 20px;
+}
+
+.style-Vector-930049456 {
+    -unity-background-image-tint-color: rgb(19, 19, 18);
+}
+
+.style-Rectangle-6686-74695180 {
+    background-color: rgba(240, 247, 246, 0);
+}
+
+.style-Menu-28171043 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+
+.style-One-Handed-Contr-517938706 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Bold.ttf);
+    font-size: 16px;
+}
+
+.style-Click-on-shoot-b-432388899 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(158, 158, 158);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Rectangle-6692-2129601246 {
+    background-color: rgba(218, 255, 249, 0);
+}
+
+.style-Frame-434-2083348234 {
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+    border-top-width: 0px;
+    border-bottom-width: 0px;
+    border-left-color: rgb(255, 186, 0);
+    border-right-color: rgb(255, 186, 0);
+    border-top-color: rgb(255, 186, 0);
+    border-bottom-color: rgb(255, 186, 0);
+}
+
+.style-Error-Text-585897672 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-left;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Poppins-Regular.ttf);
+    font-size: 12px;
+}
+
+.style-Star-31-621813100 {
+    background-color: rgba(227, 207, 255, 0);
+}
+
+.style-Follow-the-tutor-821068430 {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    color: rgb(62, 62, 62);
+    white-space: nowrap;
+    -unity-text-align: upper-center;
+    -unity-font-definition: url(project://database/Assets/Fonts/Ttf/Fredoka-Medium.ttf);
+    font-size: 24px;
+}
+

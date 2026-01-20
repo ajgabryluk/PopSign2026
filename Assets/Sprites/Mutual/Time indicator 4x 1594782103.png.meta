@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 9523fd5127f0a4391b0840d358ba18ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3203541819658207554
+    second: Time indicator 4x 1594782103_0
+  - first:
+      213: -3564045399723953495
+    second: Time indicator 4x 1594782103_1
+  - first:
+      213: -3314886856719051569
+    second: Time indicator 4x 1594782103_2
+  - first:
+      213: 1019211403887432801
+    second: Time indicator 4x 1594782103_3
+  - first:
+      213: 82497854995701864
+    second: Time indicator 4x 1594782103_4
+  - first:
+      213: -6190601564797685488
+    second: Time indicator 4x 1594782103_5
+  - first:
+      213: 4636591143583289188
+    second: Time indicator 4x 1594782103_6
+  - first:
+      213: 8355853402949688970
+    second: Time indicator 4x 1594782103_7
+  - first:
+      213: 4587075349369936992
+    second: Time indicator 4x 1594782103_8
+  - first:
+      213: 7589044969340825491
+    second: Time indicator 4x 1594782103_9
+  - first:
+      213: 1874672452590781457
+    second: Time indicator 4x 1594782103_10
+  - first:
+      213: 6158853644538168672
+    second: Time indicator 4x 1594782103_11
+  - first:
+      213: 287296937015931962
+    second: Time indicator 4x 1594782103_12
+  - first:
+      213: -7635704860194021385
+    second: Time indicator 4x 1594782103_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_0
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 70
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebef92820bbba83d0800000000000000
+      internalID: -3203541819658207554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 92
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2b6129797f98ec0800000000000000
+      internalID: -3564045399723953495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_2
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 71
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc456a287f72ff1d0800000000000000
+      internalID: -3314886856719051569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 71
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164dcbf2f57f42e00800000000000000
+      internalID: 1019211403887432801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_4
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 69
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86020cdac57152100800000000000000
+      internalID: 82497854995701864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_5
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 69
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011b1401da0961aa0800000000000000
+      internalID: -6190601564797685488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_6
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 69
+        width: 15
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f0102541b785040800000000000000
+      internalID: 4636591143583289188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_7
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 94
+        width: 63
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e1e061664f5f370800000000000000
+      internalID: 8355853402949688970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_8
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 84
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c55251ab098af30800000000000000
+      internalID: 4587075349369936992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_9
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 68
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f660ee034b15960800000000000000
+      internalID: 7589044969340825491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_10
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 83
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11442e6c9ac240a10800000000000000
+      internalID: 1874672452590781457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_11
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 70
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065415a32c4a87550800000000000000
+      internalID: 6158853644538168672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_12
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 69
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3474e3ca0facf300800000000000000
+      internalID: 287296937015931962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Time indicator 4x 1594782103_13
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 69
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff5966a2e6880690800000000000000
+      internalID: -7635704860194021385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Time indicator 4x 1594782103_0: -3203541819658207554
+      Time indicator 4x 1594782103_1: -3564045399723953495
+      Time indicator 4x 1594782103_10: 1874672452590781457
+      Time indicator 4x 1594782103_11: 6158853644538168672
+      Time indicator 4x 1594782103_12: 287296937015931962
+      Time indicator 4x 1594782103_13: -7635704860194021385
+      Time indicator 4x 1594782103_2: -3314886856719051569
+      Time indicator 4x 1594782103_3: 1019211403887432801
+      Time indicator 4x 1594782103_4: 82497854995701864
+      Time indicator 4x 1594782103_5: -6190601564797685488
+      Time indicator 4x 1594782103_6: 4636591143583289188
+      Time indicator 4x 1594782103_7: 8355853402949688970
+      Time indicator 4x 1594782103_8: 4587075349369936992
+      Time indicator 4x 1594782103_9: 7589044969340825491
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

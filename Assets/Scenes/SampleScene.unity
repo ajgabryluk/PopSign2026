@@ -1,0 +1,2379 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 0
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &519420028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 519420032}
+  - component: {fileID: 519420031}
+  - component: {fileID: 519420029}
+  - component: {fileID: 519420030}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!81 &519420029
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+--- !u!114 &519420030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!20 &519420031
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 34
+  orthographic: 1
+  orthographic size: 5
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &519420032
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &619394800
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 619394802}
+  - component: {fileID: 619394801}
+  m_Layer: 0
+  m_Name: Global Light 2D
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &619394801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 619394800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ComponentVersion: 2
+  m_LightType: 4
+  m_BlendStyleIndex: 0
+  m_FalloffIntensity: 0.5
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 0
+  m_ApplyToSortingLayers: 00000000
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 0
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0
+  m_ShadowSoftnessFalloffIntensity: 0.5
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_LocalBounds:
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+  m_PointLightInnerAngle: 360
+  m_PointLightOuterAngle: 360
+  m_PointLightInnerRadius: 0
+  m_PointLightOuterRadius: 1
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+--- !u!4 &619394802
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 619394800}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &747243215
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 747243219}
+  - component: {fileID: 747243218}
+  - component: {fileID: 747243217}
+  - component: {fileID: 747243216}
+  - component: {fileID: 747243221}
+  - component: {fileID: 747243220}
+  m_Layer: 0
+  m_Name: Canvas ee23c7fc
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &747243216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!223 &747243217
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 519420031}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!114 &747243218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb50b5b4038022744b7d09fe41d03007, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  importController:
+    monoBeh: {fileID: 747243218}
+  canvasDrawer:
+    monoBeh: {fileID: 747243218}
+    imageDrawer:
+      monoBeh: {fileID: 0}
+      unityImageDrawer:
+        monoBeh: {fileID: 0}
+      spriteRendererDrawer:
+        monoBeh: {fileID: 0}
+    textDrawer:
+      monoBeh: {fileID: 0}
+      unityTextDrawer:
+        monoBeh: {fileID: 0}
+      textMeshDrawer:
+        monoBeh: {fileID: 0}
+    autoLayoutDrawer:
+      monoBeh: {fileID: 0}
+      gridLayoutDrawer:
+        monoBeh: {fileID: 0}
+      vertLayoutDrawer:
+        monoBeh: {fileID: 0}
+      horLayoutDrawer:
+        monoBeh: {fileID: 0}
+      layoutElementDrawer:
+        monoBeh: {fileID: 0}
+    contentSizeFitterDrawer:
+      monoBeh: {fileID: 0}
+    aspectRatioFitterDrawer:
+      monoBeh: {fileID: 0}
+    maskDrawer:
+      monoBeh: {fileID: 0}
+    toggleDrawer:
+      monoBeh: {fileID: 0}
+    buttonDrawer:
+      monoBeh: {fileID: 747243218}
+      ubDrawer:
+        monoBeh: {fileID: 0}
+    scriptGenerator:
+      monoBeh: {fileID: 0}
+    inputFieldDrawer:
+      monoBeh: {fileID: 0}
+    scrollViewDrawer:
+      monoBeh: {fileID: 0}
+    localizationDrawer:
+      monoBeh: {fileID: 0}
+      dalDrawer:
+        monoBeh: {fileID: 0}
+    shadowDrawer:
+      monoBeh: {fileID: 0}
+    canvasGroupDrawer:
+      monoBeh: {fileID: 0}
+    gameObjectDrawer:
+      monoBeh: {fileID: 747243218}
+  uitkConverter:
+    monoBeh: {fileID: 0}
+    uxmlCreator:
+      monoBeh: {fileID: 0}
+      _baseStyleBuilder:
+        monoBeh: {fileID: 0}
+        imageStyleBuilder:
+          monoBeh: {fileID: 0}
+        textStyleBuilder:
+          monoBeh: {fileID: 0}
+    baseStyleBuilder:
+      monoBeh: {fileID: 0}
+      imageStyleBuilder:
+        monoBeh: {fileID: 0}
+      textStyleBuilder:
+        monoBeh: {fileID: 0}
+  projectCacher:
+    monoBeh: {fileID: 747243218}
+  hashCacher:
+    monoBeh: {fileID: 747243218}
+  projectDownloader:
+    monoBeh: {fileID: 747243218}
+  imageTypeSetter:
+    monoBeh: {fileID: 747243218}
+  duplicateFinder:
+    monoBeh: {fileID: 747243218}
+  scriptGenerator:
+    monoBeh: {fileID: 0}
+  delegateHolder:
+    monoBeh: {fileID: 747243218}
+  settings:
+    monoBeh: {fileID: 747243218}
+    mainSettings:
+      monoBeh: {fileID: 747243218}
+      uiFramework: 1
+      positioningMode: 0
+      pivotType: 4
+      goLayer: 5
+      rawImport: 0
+      https: 1
+      gameObjectNameMaxLength: 32
+      textObjectNameMaxLength: 16
+      allowedNameChars: 5f002000280029003d002e002d005b005d002b00
+      windowMode: 0
+      projectUrl: 85zop6fAulS92k0VtgbDXL
+    uitkSettings:
+      monoBeh: {fileID: 747243218}
+      uitkOutputPath: Assets/UITK Output
+    imageSpritesSettings:
+      monoBeh: {fileID: 747243218}
+      proceduralCondition: 3
+      svgCondition: 3
+      imageComponent: 0
+      downloadOptions: 5
+      redownloadSprites: 0
+      spritesPath: Assets/Sprites
+      imageFormat: 0
+      imageScale: 4
+      maxSpriteSize: {x: 4096, y: 4096}
+      preserveRatioMode: 0
+      pixelsPerUnit: 100
+      useImageLinearMaterial: 1
+    textureImporterSettings:
+      monoBeh: {fileID: 747243218}
+      crunchedCompression: 0
+      compressionQuality: 100
+      isReadable: 1
+      mipmapEnabled: 0
+      textureType: 8
+      textureCompression: 0
+      spriteImportMode: 1
+    shadowSettings:
+      monoBeh: {fileID: 0}
+      shadowComponent: 0
+    buttonSettings:
+      monoBeh: {fileID: 0}
+      buttonComponent: 0
+      unityButtonSettings:
+        monoBeh: {fileID: 0}
+        normalColor: {r: 1, g: 1, b: 1, a: 1}
+        highlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+        pressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+        selectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+        disabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+        colorMultiplier: 1
+        fadeDuration: 0.1
+      transition: 0
+    locSettings:
+      monoBeh: {fileID: 747243218}
+      locComponent: 0
+      locKeyCaseType: 0
+      currentFigmaLayoutCulture: en-US
+      locKeyMaxLenght: 24
+      localizator: {fileID: 0}
+      locFolderPath: Assets/Resources/Localizations
+      locFileName: Localization.csv
+      csvSeparator: 59
+    scriptGenSettings:
+      monoBeh: {fileID: 747243218}
+      serializationMode: 0
+      namespace: MyNamespace
+      baseClass: MonoBehaviour
+      outputPath: Assets/GeneratedScripts
+      fieldNameMaxLenght: 16
+      methodNameMaxLenght: 16
+      classNameMaxLenght: 16
+    novaSettings:
+      monoBeh: {fileID: 0}
+      inputTexture: {fileID: 0}
+    joshPuiSettings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+      falloffDistance: 1
+    mpuikitSettings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+      falloffDistance: 0.5
+    dttPuiSettings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+      falloffDistance: 1
+    svgImageSettings:
+      monoBeh: {fileID: 0}
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+    svgImporterSettings:
+      monoBeh: {fileID: 0}
+      gradientResolution: 64
+      customPivot: {x: 0.5, y: 0.5}
+      generatePhysicsShape: 0
+      stepDistance: 1
+      samplingSteps: 3
+      advancedMode: 1
+      maxCordDeviationEnabled: 0
+      maxCordDeviation: 1
+      maxTangentAngleEnabled: 0
+      maxTangentAngle: 5
+    unityImageSettings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+    rawImageSettings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+    shapes2D_Settings:
+      monoBeh: {fileID: 0}
+      type: 0
+      raycastTarget: 1
+      preserveAspect: 1
+      raycastPadding: {x: 0, y: 0, z: 0, w: 0}
+      maskable: 1
+    srSettings:
+      monoBeh: {fileID: 0}
+      flipX: 0
+      flipY: 0
+      maskInteraction: 0
+      sortPoint: 0
+      sortingLayer: Default
+      nextOrderStep: 10
+    textMeshSettings:
+      monoBeh: {fileID: 747243218}
+      autoSize: 1
+      overrideTags: 0
+      wrapping: 1
+      orthographicMode: 1
+      richText: 1
+      raycastTarget: 1
+      parseEscapeCharacters: 1
+      visibleDescender: 1
+      kerning: 1
+      extraPadding: 0
+      overflow: 0
+      horizontalMapping: 0
+      verticalMapping: 0
+      geometrySorting: 0
+      shader: {fileID: 0}
+    textFontsSettings:
+      monoBeh: {fileID: 747243218}
+      textComponent: 1
+    unityTextSettings:
+      monoBeh: {fileID: 747243218}
+      bestFit: 1
+      fontLineSpacing: 1
+      horizontalWrapMode: 0
+      verticalWrapMode: 0
+    prefabSettings:
+      monoBeh: {fileID: 747243218}
+      prefabsPath: Assets/Prefabs
+      textPrefabNameType: 0
+  eventHandlers:
+    monoBeh: {fileID: 747243218}
+  events:
+    monoBeh: {fileID: 747243218}
+    onProjectDownloadFail:
+      m_PersistentCalls:
+        m_Calls: []
+    onProjectDownloadStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onProjectDownloaded:
+      m_PersistentCalls:
+        m_Calls: []
+    onImportStart:
+      m_PersistentCalls:
+        m_Calls: []
+    onImportComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    onImportFail:
+      m_PersistentCalls:
+        m_Calls: []
+    onObjectInstantiate:
+      m_PersistentCalls:
+        m_Calls: []
+    onAddComponent:
+      m_PersistentCalls:
+        m_Calls: []
+  ctsController:
+    monoBeh: {fileID: 747243218}
+  prefabCreator:
+    monoBeh: {fileID: 0}
+    pstructs: []
+    syncHelpers: []
+  folderCreator:
+    monoBeh: {fileID: 747243218}
+  inspectorDrawer:
+    monoBeh: {fileID: 747243218}
+    _selectableHambItems:
+    - id: 0:0
+      fade:
+        m_Target: 1
+        speed: 4
+        m_Value: 1
+      checkBoxValue:
+        _value: 1
+        _temp: 1
+      guiContent:
+        m_Text: FRAMES TO IMPORT (87/87)
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: "FRAMES TO IMPORT (87/87)\u200B"
+      buttonGuiContent:
+        m_Text: 
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: 
+    - id: 1103:8006
+      fade:
+        m_Target: 1
+        speed: 4
+        m_Value: 1
+      checkBoxValue:
+        _value: 1
+        _temp: 1
+      guiContent:
+        m_Text: Hi-Fi Prototype (87/87)
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: "Hi-Fi Prototype (87/87)\u200B"
+      buttonGuiContent:
+        m_Text: 
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: 
+    _document:
+      id: 0:0
+      name: Document
+      type: 1
+      selected: 1
+      childs:
+      - rid: 2765878117557601338
+  authorizer:
+    monoBeh: {fileID: 747243218}
+    _selectedTableIndex: 0
+    _options:
+    - m_Text: Marziah Islam | marziah.islam0228@gmail.com
+      m_Image: {fileID: 1361134459}
+      m_Tooltip: 
+      m_TextWithWhitespace: "Marziah Islam | marziah.islam0228@gmail.com\u200B"
+  requestSender:
+    monoBeh: {fileID: 747243218}
+    pbarProgress: 0
+    pbarBytes: 0
+    _requestCount: 0
+    _timeoutActive: 0
+    _remainingTime: 0
+  hashGenerator:
+    monoBeh: {fileID: 747243218}
+  nameHumanizer:
+    monoBeh: {fileID: 747243218}
+  fontDownloader:
+    monoBeh: {fileID: 747243218}
+    tmpDownloader:
+      monoBeh: {fileID: 747243218}
+      samplingPointSize: 90
+      atlasPadding: 5
+      renderMode: 4165
+      atlasWidth: 512
+      atlasHeight: 512
+      atlasPopulationMode: 1
+      enableMultiAtlasSupport: 1
+      unityTmpFonts:
+        missing:
+        - fontSubset: 1
+          fontMetadata:
+            family: Proxima Nova
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 0}
+        existing:
+        - fontSubset: 1
+          fontMetadata:
+            family: Fredoka
+            weight: 700
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: fd66fe13dceff4615b7b63c5e94d3c5a, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Poppins
+            weight: 600
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 8e5ab2e4a04d34f2297c0b5d8e427cf1, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Poppins
+            weight: 500
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 987cd8526c6c0429abc438a1596bd18f, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Fredoka
+            weight: 500
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 23ebe550f5fef4ca88baae656d88ac4a, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Fredoka
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 63b120e4b5c194044a8ddea21876bdf9, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Poppins
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: e0ffa72549b4a4802a3709155fbc94d8, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Poppins
+            weight: 700
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: e6d237830b48f49dabbc762d729e274b, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Chilanka
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: e7990f715bf2442d484556dabeff5233, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Freckle Face
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 57760b662231d421aa19eab5ed9dd9ca, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Jaldi
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 4b3fbdaa216d34b66810c720cc5be083, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Jua
+            weight: 400
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 552f2bc23d2f84c67bdef82e70f510df, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Poppins
+            weight: 800
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 54bfef58b50a648cc842a0b96dd3d329, type: 2}
+        - fontSubset: 1
+          fontMetadata:
+            family: Fredoka
+            weight: 600
+            fontStyle: 0
+          bytes: 
+          font: {fileID: 11400000, guid: 9f390827e3aa640c5b7b2e29758a8a60, type: 2}
+    ttfDownloader:
+      monoBeh: {fileID: 747243218}
+    gFontsApi:
+      monoBeh: {fileID: 747243218}
+      fontSubsets: 1
+  fontLoader:
+    monoBeh: {fileID: 747243218}
+    ttfFontsPath: Assets/Fonts/Ttf
+    tmpFontsPath: Assets/Fonts/Sdf
+    ttfFonts:
+    - {fileID: 12800000, guid: f76e9fd648f16459ab1af9c984e5e11b, type: 3}
+    - {fileID: 12800000, guid: e94b8f909731b428e9eeeb55192afc14, type: 3}
+    - {fileID: 12800000, guid: cff5cbeae82f34b8a9bfc954ee59a00b, type: 3}
+    - {fileID: 12800000, guid: 508972afeb6cf47c296b8a901de06bd5, type: 3}
+    - {fileID: 12800000, guid: a0537dd50662647fd95b8f5cdce48bc4, type: 3}
+    - {fileID: 12800000, guid: 5e1ec2284dff14ada8559670b17fb6f3, type: 3}
+    - {fileID: 12800000, guid: bf5c0220df4574f00b83f0f2e43a9f91, type: 3}
+    - {fileID: 12800000, guid: f2a4ce87b83b14f7798579948f4db1a9, type: 3}
+    - {fileID: 12800000, guid: bc4175da05a3d48e49800e50645ae0c6, type: 3}
+    - {fileID: 12800000, guid: 2a49ef3be57284ccfb363e39732fb472, type: 3}
+    - {fileID: 12800000, guid: 3a7304ce3f8d64ed18019b78909cd511, type: 3}
+    - {fileID: 12800000, guid: 3f20af34d35fd490391315953ebeb690, type: 3}
+    - {fileID: 12800000, guid: 9a61c7b86fd0140aa9badb6eb780b74f, type: 3}
+    - {fileID: 12800000, guid: 82bf629ab651e4c29b6dddaff6130bc3, type: 3}
+    - {fileID: 12800000, guid: d81ac3cf78c0248fa88cda8c07cd3069, type: 3}
+    - {fileID: 12800000, guid: 3e66d6d7b1f384c738374c5d80e52c42, type: 3}
+    - {fileID: 12800000, guid: 31fe9ae5bd9ca448097d796d5b9dec9b, type: 3}
+    - {fileID: 12800000, guid: ccc4ea9d4a3884ad39a0428f407b1d5c, type: 3}
+    - {fileID: 12800000, guid: 85d0c08b3e56d4dbda0bea927f04c349, type: 3}
+    - {fileID: 12800000, guid: face713ef73e74726b5afee7ed1f9f30, type: 3}
+    - {fileID: 12800000, guid: e695cb0c8557a46118b12e924ab457f0, type: 3}
+    - {fileID: 12800000, guid: d8e20dcbf52454c4785bb16725a9b6f1, type: 3}
+    - {fileID: 12800000, guid: 7dcf89945423e431abc68dcf41f34e32, type: 3}
+    - {fileID: 12800000, guid: f106b936385ef46cbbdb8c76ee4f34c8, type: 3}
+    - {fileID: 12800000, guid: 138c94195bbdb4ec7add778c4d2dda63, type: 3}
+    - {fileID: 12800000, guid: 264321da15c824397a76d26180e4ee15, type: 3}
+    - {fileID: 12800000, guid: 42ce1707fd21d44f1ac59cc865dc5967, type: 3}
+    - {fileID: 12800000, guid: f51823daeaeda409c814502904b542be, type: 3}
+    - {fileID: 12800000, guid: a8126dde8a7b942938b162e1e88f8612, type: 3}
+    - {fileID: 12800000, guid: e7bc244c7787c4a9cab9eec49ee88e3c, type: 3}
+    - {fileID: 12800000, guid: f605140fe0e994588bb908ab90ccf81f, type: 3}
+    - {fileID: 12800000, guid: b6e7f0c608add4646baf65a253bfd85e, type: 3}
+    - {fileID: 12800000, guid: ed81b38856a7b47389eb8b911a19f134, type: 3}
+    - {fileID: 12800000, guid: ffe806373e47740af9e76451b1bd4c61, type: 3}
+    - {fileID: 12800000, guid: fd717be959ab143d2a9aec0c681edb54, type: 3}
+    - {fileID: 12800000, guid: 5063fefa61a834ac1922aa696738766e, type: 3}
+    - {fileID: 12800000, guid: 2b23a2598869146cabe26213379e01c4, type: 3}
+    - {fileID: 12800000, guid: b367d7e434ec8433aa76e41ed9a97253, type: 3}
+    - {fileID: 12800000, guid: 566f62452793c4b32a90f91cacee4265, type: 3}
+    - {fileID: 12800000, guid: 2f85e75d0b00047eb894d33c184d5353, type: 3}
+    - {fileID: 12800000, guid: 2be2e9464a465472fa0f0744bbd5fdb2, type: 3}
+    - {fileID: 12800000, guid: a9933529fe3dc45519fd5476dc3a01a1, type: 3}
+    - {fileID: 12800000, guid: b13f14026d33f4479816804f29df1e83, type: 3}
+    - {fileID: 12800000, guid: 271884dcbe78a48f1a7a75d9b4b5e3f8, type: 3}
+    - {fileID: 12800000, guid: bad4286ed47f341d8bb22a24d8086ae7, type: 3}
+    - {fileID: 12800000, guid: e42bf6bd0f3764981a5fa4222209d6a5, type: 3}
+    - {fileID: 12800000, guid: 83147f5602d9d4237b4f75e03f287205, type: 3}
+    tmpFonts: []
+  graphicHelpers:
+    monoBeh: {fileID: 747243218}
+  tagSetter:
+    monoBeh: {fileID: 747243218}
+  spriteProcessor:
+    monoBeh: {fileID: 747243218}
+  tools:
+    monoBeh: {fileID: 747243218}
+    needShowRateMe: 0
+  nameSetter:
+    monoBeh: {fileID: 747243218}
+  syncHelper:
+    monoBeh: {fileID: 747243218}
+  transformSetter:
+    monoBeh: {fileID: 747243218}
+  currentProject:
+    monoBeh: {fileID: 747243218}
+    lastImportedFrames: []
+    localPrefabs: []
+    projectName: Pop Sign Design - Viswak (Marziah Copy)
+  spriteGenerator:
+    monoBeh: {fileID: 747243218}
+    rectTransform: {fileID: 0}
+    meshRenderer: {fileID: 0}
+    meshFilter: {fileID: 0}
+    camera: {fileID: 0}
+  spriteColorizer:
+    monoBeh: {fileID: 747243218}
+  spritePathSetter:
+    monoBeh: {fileID: 747243218}
+  spriteDownloader:
+    monoBeh: {fileID: 747243218}
+  spriteSlicer:
+    monoBeh: {fileID: 747243218}
+  preImportDataCreator:
+    monoBeh: {fileID: 0}
+  guid: ee23c7fc
+  references:
+    version: 2
+    RefIds:
+    - rid: 2765878117557601338
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8006
+        name: Hi-Fi Prototype
+        type: 2
+        selected: 1
+        childs:
+        - rid: 2765878117557601339
+        - rid: 2765878117557601340
+        - rid: 2765878117557601341
+        - rid: 2765878117557601342
+        - rid: 2765878117557601343
+        - rid: 2765878117557601344
+        - rid: 2765878117557601345
+        - rid: 2765878117557601346
+        - rid: 2765878117557601347
+        - rid: 2765878117557601348
+        - rid: 2765878117557601349
+        - rid: 2765878117557601350
+        - rid: 2765878117557601351
+        - rid: 2765878117557601352
+        - rid: 2765878117557601353
+        - rid: 2765878117557601354
+        - rid: 2765878117557601355
+        - rid: 2765878117557601356
+        - rid: 2765878117557601357
+        - rid: 2765878117557601358
+        - rid: 2765878117557601359
+        - rid: 2765878117557601360
+        - rid: 2765878117557601361
+        - rid: 2765878117557601362
+        - rid: 2765878117557601363
+        - rid: 2765878117557601364
+        - rid: 2765878117557601365
+        - rid: 2765878117557601366
+        - rid: 2765878117557601367
+        - rid: 2765878117557601368
+        - rid: 2765878117557601369
+        - rid: 2765878117557601370
+        - rid: 2765878117557601371
+        - rid: 2765878117557601372
+        - rid: 2765878117557601373
+        - rid: 2765878117557601374
+        - rid: 2765878117557601375
+        - rid: 2765878117557601376
+        - rid: 2765878117557601377
+        - rid: 2765878117557601378
+        - rid: 2765878117557601379
+        - rid: 2765878117557601380
+        - rid: 2765878117557601381
+        - rid: 2765878117557601382
+        - rid: 2765878117557601383
+        - rid: 2765878117557601384
+        - rid: 2765878117557601385
+        - rid: 2765878117557601386
+        - rid: 2765878117557601387
+        - rid: 2765878117557601388
+        - rid: 2765878117557601389
+        - rid: 2765878117557601390
+        - rid: 2765878117557601391
+        - rid: 2765878117557601392
+        - rid: 2765878117557601393
+        - rid: 2765878117557601394
+        - rid: 2765878117557601395
+        - rid: 2765878117557601396
+        - rid: 2765878117557601397
+        - rid: 2765878117557601398
+        - rid: 2765878117557601399
+        - rid: 2765878117557601400
+        - rid: 2765878117557601401
+        - rid: 2765878117557601402
+        - rid: 2765878117557601403
+        - rid: 2765878117557601404
+        - rid: 2765878117557601405
+        - rid: 2765878117557601406
+        - rid: 2765878117557601407
+        - rid: 2765878117557601408
+        - rid: 2765878117557601409
+        - rid: 2765878117557601410
+        - rid: 2765878117557601411
+        - rid: 2765878117557601412
+        - rid: 2765878117557601413
+        - rid: 2765878117557601414
+        - rid: 2765878117557601415
+        - rid: 2765878117557601416
+        - rid: 2765878117557601417
+        - rid: 2765878117557601418
+        - rid: 2765878117557601419
+        - rid: 2765878117557601420
+        - rid: 2765878117557601421
+        - rid: 2765878117557601422
+        - rid: 2765878117557601423
+        - rid: 2765878117557601424
+        - rid: 2765878117557601425
+    - rid: 2765878117557601339
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8007
+        name: Onboarding
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601340
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8032
+        name: GT Logo
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601341
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8056
+        name: RIT Logo
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601342
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8080
+        name: Onboarding 1
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601343
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8158
+        name: How to play 1
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601344
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8193
+        name: How to play 5
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601345
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8226
+        name: How to play 4
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601346
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8261
+        name: How to play 3
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601347
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8296
+        name: How to play 2
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601348
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8331
+        name: Sample game - Practice signs
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601349
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8361
+        name: Profile creation 1
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601350
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8394
+        name: Profile creation 2
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601351
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8427
+        name: Profile creation 3
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601352
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8461
+        name: Profile creation 4
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601353
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8495
+        name: Sign In 1
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601354
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8527
+        name: Sign In 2
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601355
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8559
+        name: Home
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601356
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8674
+        name: Home
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601357
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8795
+        name: Tool tip
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601358
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:8966
+        name: Tool tip
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601359
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9088
+        name: Tool tip
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601360
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9210
+        name: Profile
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601361
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9312
+        name: Sign of day
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601362
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9344
+        name: Sign of day practice
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601363
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9379
+        name: Settings
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601364
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9451
+        name: Game page
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601365
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9621
+        name: Game page
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601366
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:9818
+        name: Game page
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601367
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10002
+        name: Sample game - game
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601368
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10184
+        name: Learn signs
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601369
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10375
+        name: How to play
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601370
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10567
+        name: Sample game - Incentive
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601371
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10594
+        name: Phrase learning
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601372
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10626
+        name: Dictionary
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601373
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10698
+        name: Storybooks
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601374
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10737
+        name: Storybooks
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601375
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10781
+        name: Storybooks
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601376
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10826
+        name: Progress storybook
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601377
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10870
+        name: Quiz landing
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601378
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10901
+        name: What phrase
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601379
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:10951
+        name: What phrase 2
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601380
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11003
+        name: What phrase 3
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601381
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11053
+        name: What phrase 4
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601382
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11102
+        name: What phrase 5
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601383
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11149
+        name: What phrase 6
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601384
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11198
+        name: What phrase 7
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601385
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11245
+        name: What phrase Correct
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601386
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11294
+        name: What phrase Hint
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601387
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11364
+        name: Quiz Production
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601388
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11397
+        name: Quiz Production - Wrong
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601389
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11432
+        name: Quiz review
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601390
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11474
+        name: Personal report
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601391
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11560
+        name: Quiz Production Hint
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601392
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11598
+        name: Quiz Production A
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601393
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11632
+        name: Quiz Production Correct
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601394
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11669
+        name: Quiz Flash cards
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601395
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11697
+        name: Dictionary 1
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601396
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11735
+        name: Saved SIgn look up
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601397
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11768
+        name: Red
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601398
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11804
+        name: Saved
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601399
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11840
+        name: Sign Practice
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601400
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11881
+        name: Category
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601401
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:11917
+        name: 'Phrase learning 3 '
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601402
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12019
+        name: 'Phrase learning 3 '
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601403
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12121
+        name: Phrase learning 5
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601404
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12152
+        name: Phrase learning 6
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601405
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12178
+        name: Game score
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601406
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12206
+        name: Phrase learning - word order
+        type: 3
+        selected: 1
+        childs: []
+    - rid: 2765878117557601407
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12257
+        name: Onboarding
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601408
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12258
+        name: Sample game
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601409
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12259
+        name: Profile Creation
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601410
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12260
+        name: Home
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601411
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12261
+        name: Game page
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601412
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12262
+        name: Phrase Learning
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601413
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12263
+        name: Dictionary
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601414
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12264
+        name: Storybooks
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601415
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12265
+        name: Quiz
+        type: 15
+        selected: 1
+        childs: []
+    - rid: 2765878117557601416
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12266
+        name: Vector 61
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601417
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12267
+        name: Vector 62
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601418
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12268
+        name: Vector 63
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601419
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12269
+        name: Vector 64
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601420
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12270
+        name: Vector 65
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601421
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12271
+        name: Vector 66
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601422
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12272
+        name: Vector 67
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601423
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12273
+        name: Vector 68
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601424
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12274
+        name: Vector 69
+        type: 6
+        selected: 1
+        childs: []
+    - rid: 2765878117557601425
+      type: {class: SelectableFObject, ns: DA_Assets.FCU, asm: Assembly-CSharp}
+      data:
+        id: 1103:12275
+        name: Sample game - Practice signs
+        type: 3
+        selected: 1
+        childs: []
+--- !u!224 &747243219
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
+--- !u!114 &747243220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 0
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  _SortingLayer: 0
+  _SortingLayerID: 0
+  _SortingOrder: 0
+  m_hasFontAssetChanged: 0
+  m_renderer: {fileID: 747243221}
+  m_maskType: 0
+--- !u!23 &747243221
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747243215}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &835249648
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 835249650}
+  - component: {fileID: 835249649}
+  m_Layer: 0
+  m_Name: GameObjectSample
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &835249649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 835249648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_PanelSettings: {fileID: 11400000, guid: c4da0f6f17e7844ba8ea7df840191891, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: e91bd9c2ac3fb48cb922259c12e9768e,
+    type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &835249650
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 835249648}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1004.0198, y: -4829.0874, z: -9.36493}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!28 &1361134459
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 100
+  m_Height: 100
+  m_CompleteImageSize: 39945
+  m_MipsStripped: 0
+  m_TextureFormat: 3
+  m_MipCount: 7
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 39945
+  _typelessdata: fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7fafbb7
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!1 &1438511394
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1438511397}
+  - component: {fileID: 1438511396}
+  - component: {fileID: 1438511398}
+  m_Layer: 5
+  m_Name: DictionaryScreen
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1438511396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_PanelSettings: {fileID: 11400000, guid: c4da0f6f17e7844ba8ea7df840191891, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 17c09ec371d3341ada8738dae2c25b95,
+    type: 3}
+  m_SortingOrder: 2
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &1438511397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438511394}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1438511398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438511394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3671185dfd49d4dd988399f084cea11d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  screens:
+  - {fileID: 9197481963319205126, guid: 17c09ec371d3341ada8738dae2c25b95, type: 3}
+  - {fileID: 9197481963319205126, guid: e8df7bd76027144709768afc696e56f3, type: 3}
+  - {fileID: 9197481963319205126, guid: e96440d86f3a54438b5d11cf135d62d3, type: 3}
+  - {fileID: 9197481963319205126, guid: 3fdb43f621c234e7c853a3ecb125b300, type: 3}
+  - {fileID: 9197481963319205126, guid: d394de13dbea445bda9d348e4d3a4cb3, type: 3}
+  - {fileID: 9197481963319205126, guid: 960177b2bd4bb483eb677827d694ffbe, type: 3}
+  - {fileID: 9197481963319205126, guid: 5fed403b6ac5a4e2e82a81151327e08b, type: 3}
+--- !u!1 &1731515871
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1731515874}
+  - component: {fileID: 1731515873}
+  - component: {fileID: 1731515872}
+  m_Layer: 5
+  m_Name: HomeScreen
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1731515872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731515871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d96912fb2fbb4d3a997731fa6f53f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  screens:
+  - {fileID: 9197481963319205126, guid: d49f1a9960cec4847a622742e51590a9, type: 3}
+  - {fileID: 9197481963319205126, guid: 111632ca326d44ce4a927250892c14e4, type: 3}
+  - {fileID: 9197481963319205126, guid: 9023245fc6aa541a5b42cdc847e92a06, type: 3}
+  - {fileID: 9197481963319205126, guid: 3b5e498e258a34642a05c72a163c3216, type: 3}
+  - {fileID: 9197481963319205126, guid: e91bd9c2ac3fb48cb922259c12e9768e, type: 3}
+  screenController: {fileID: 2030056488}
+--- !u!114 &1731515873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731515871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_PanelSettings: {fileID: 11400000, guid: c4da0f6f17e7844ba8ea7df840191891, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: d49f1a9960cec4847a622742e51590a9,
+    type: 3}
+  m_SortingOrder: 1
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &1731515874
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731515871}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1896802070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1896802072}
+  - component: {fileID: 1896802071}
+  m_Layer: 0
+  m_Name: GameObject2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1896802071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1896802070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_PanelSettings: {fileID: 11400000, guid: c4da0f6f17e7844ba8ea7df840191891, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 3f83d58be84f446adbc9e9e070bea4a6,
+    type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &1896802072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1896802070}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 989.76843, y: -4844.421, z: -9.685597}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2030056487
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2030056489}
+  - component: {fileID: 2030056488}
+  m_Layer: 0
+  m_Name: ScreenController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2030056488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030056487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50604ccfde68a4093914c795f0e40665, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  homeScreen: {fileID: 1731515871}
+  dictionaryScreen: {fileID: 1438511394}
+--- !u!4 &2030056489
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030056487}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2030422867
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2030422870}
+  - component: {fileID: 2030422869}
+  - component: {fileID: 2030422868}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2030422868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030422867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
+  m_HorizontalAxis: Horizontal
+  m_VerticalAxis: Vertical
+  m_SubmitButton: Submit
+  m_CancelButton: Cancel
+  m_InputActionsPerSecond: 10
+  m_RepeatDelay: 0.5
+  m_ForceModuleActive: 0
+--- !u!114 &2030422869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030422867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &2030422870
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030422867}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 519420032}
+  - {fileID: 619394802}
+  - {fileID: 747243219}
+  - {fileID: 2030422870}
+  - {fileID: 1896802072}
+  - {fileID: 835249650}
+  - {fileID: 1731515874}
+  - {fileID: 1438511397}
+  - {fileID: 2030056489}

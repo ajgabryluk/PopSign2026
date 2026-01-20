@@ -1,0 +1,34 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" xmlns:ui="UnityEngine.UIElements">
+  <Style src="PopSignDesignVis_Style_1.uss" />
+  <ui:VisualElement name="Sign-In-2" style=" position: absolute; left: 3231px; top: 2325px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: hidden;&#xA;" class="style-Sign-Practice-1691058981">
+    <ui:VisualElement name="Time-indicator" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 46px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png);" class="style-Frame-482-1836415433" />
+    <fcu:GapContainer name="Frame-480" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: absolute; left: 24px; top: 46px; right: auto; bottom: auto; width: 346px; height: 220px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <fcu:GapContainer name="Navigation-Bar-Frame-439" gap-X="265" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: center; justify-content: flex-start; position: relative; height: 24px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Arrow-Arrow-Left-LG" style=" position: relative; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Arrow%20%20%20Arrow_Left_LG%204x%20904275181.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-484" gap-Y="45" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: relative; height: 30px; width: auto; align-self: stretch;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <fcu:GapContainer name="Frame-483" gap-Y="4" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: center; justify-content: flex-start; position: relative; height: 30px; width: 337px;    overflow: hidden;&#xA;" class="style-Frame-482-1836415433">
+          <ui:Label name="Page-Heading" style=" position: relative; height: 30px; width: 337px;    overflow: visible;&#xA;" class="style-Page-Heading-501404531" text="Sign In" />
+        </fcu:GapContainer>
+      </fcu:GapContainer>
+    </fcu:GapContainer>
+    <fcu:GapContainer name="Fixed-Length-Button" gap-X="10" style="    padding-left: 116px;&#xA;    padding-right: 116px;&#xA;    padding-top: 16px;&#xA;    padding-bottom: 16px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 25px; top: 730px; right: auto; bottom: auto; width: 343px; height: 68px;    overflow: hidden;&#xA;" class="style-Primary-Medium-Button-1808122131" xmlns:fcu="DA_Assets.FCU">
+      <ui:Label name="Button" style=" position: relative; width: 81px; height: 36px;    overflow: visible;&#xA;" class="style-Button-951496188" text="Sign In" />
+    </fcu:GapContainer>
+    <fcu:GapContainer name="Frame-494" gap-Y="0" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: absolute; left: 24px; top: 249px; right: auto; bottom: auto; width: 345px; height: 210px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <ui:VisualElement name="Frame-435" style=" position: relative; height: 105px; width: auto; align-self: stretch;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:Label name="Field-Name" style=" position: absolute; left: 14px; top: 0px; right: auto; bottom: auto; width: 345px; height: 24px;    overflow: visible;&#xA;" class="style-S-774616996" text="Email or Username" />
+        <fcu:GapContainer name="Frame-434" gap-X="0" style="    padding-left: 14px;&#xA;    padding-right: 14px;&#xA;    padding-top: 15px;&#xA;    padding-bottom: 15px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 0px; top: 30px; right: auto; bottom: auto; width: 345px; height: 52px;    overflow: hidden;&#xA;" class="style-Frame-434-2083348234">
+          <ui:Label name="Placeholder-Text" style=" position: relative; width: 91px; height: 22px;    overflow: visible;&#xA;" class="style-What-is-that-Dog-1146557808" text="peterparker" />
+        </fcu:GapContainer>
+      </ui:VisualElement>
+      <ui:VisualElement name="Frame-481" style=" position: relative; height: 105px; width: auto; align-self: stretch;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:Label name="Field-Name" style=" position: absolute; left: 14px; top: 0px; right: auto; bottom: auto; width: 345px; height: 24px;    overflow: visible;&#xA;" class="style-S-774616996" text="Password" />
+        <fcu:GapContainer name="Frame-434" gap-X="0" style="    padding-left: 14px;&#xA;    padding-right: 14px;&#xA;    padding-top: 15px;&#xA;    padding-bottom: 15px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 0px; top: 30px; right: auto; bottom: auto; width: 345px; height: 52px;    overflow: hidden;&#xA;" class="style-Frame-434-2083348234">
+          <ui:Label name="GameObject-110385574654326" style=" position: relative; width: 101px; height: 22px;    overflow: visible;&#xA;" class="style-What-is-that-Dog-1146557808" text="••••••••••••••••" />
+        </fcu:GapContainer>
+      </ui:VisualElement>
+    </fcu:GapContainer>
+    <ui:Label name="Not-registered-y" style=" position: absolute; left: 30px; top: 682px; right: auto; bottom: auto; width: 333px; height: 26px;    overflow: visible;&#xA;" class="style-Learn-more-about-1491882460" text="Not registered yet? Sign up" />
+  </ui:VisualElement>
+</ui:UXML>

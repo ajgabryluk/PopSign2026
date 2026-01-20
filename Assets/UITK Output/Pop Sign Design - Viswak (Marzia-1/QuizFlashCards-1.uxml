@@ -1,0 +1,64 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" xmlns:ui="UnityEngine.UIElements">
+  <Style src="PopSignDesignVis_Style_1.uss" />
+  <ui:VisualElement name="Quiz-Flash-cards" style=" position: absolute; left: 6633px; top: 11295px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: hidden;&#xA;" class="style-Sample-game-Practice-signs-251575614">
+    <ui:VisualElement name="Time-indicator" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 46px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png);" class="style-Frame-482-1836415433" />
+    <ui:VisualElement name="Card-Stack" style=" position: absolute; left: 22px; top: 257px; right: auto; bottom: auto; width: 350px; height: 445px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+      <ui:VisualElement name="Card-3" style=" position: absolute; left: 0px; top: 70px; right: auto; bottom: auto; width: 280px; height: 288px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Component-20" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+          <ui:VisualElement name="Back" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Dad" style=" position: absolute; left: 152px; top: 6px; right: auto; bottom: auto; width: 44px; height: 29px;    overflow: visible;&#xA;" class="style-Dad-1058204061" text="Dad" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 312px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20691874957.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+            <fcu:GapContainer name="Frame-454" gap-X="10" style="    padding-left: 6px;&#xA;    padding-right: 6px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: flex-end; justify-content: flex-end; position: absolute; left: 4px; top: 44px; right: auto; bottom: auto; width: 336px; height: 177px;    overflow: visible;&#xA;" class="style-Frame-454-772311410" xmlns:fcu="DA_Assets.FCU">
+              <ui:VisualElement name="Group-481529" style=" position: relative; width: 28px; height: 28px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Group%20481529%204x%20-1104237611.png);" class="style-Group-481529-1104237611" />
+            </fcu:GapContainer>
+          </ui:VisualElement>
+          <ui:VisualElement name="Front" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Dad" style=" position: absolute; left: 140px; top: 92px; right: auto; bottom: auto; width: 59px; height: 39px;    overflow: visible;&#xA;" class="style-Dad-736573231" text="Dad" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 307px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20-937315491.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+          </ui:VisualElement>
+        </ui:VisualElement>
+      </ui:VisualElement>
+      <ui:VisualElement name="Card-2" style=" position: absolute; left: 0px; top: 47px; right: auto; bottom: auto; width: 294px; height: 302px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Component-20" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+          <ui:VisualElement name="Back" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Red" style=" position: absolute; left: 153px; top: 6px; right: auto; bottom: auto; width: 42px; height: 29px;    overflow: visible;&#xA;" class="style-Dad-1058204061" text="Red" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 312px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20691874957.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+            <fcu:GapContainer name="Frame-454" gap-X="10" style="    padding-left: 6px;&#xA;    padding-right: 6px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: flex-end; justify-content: flex-end; position: absolute; left: 4px; top: 44px; right: auto; bottom: auto; width: 336px; height: 177px;    overflow: visible;&#xA;" class="style-Frame-454-772311410" xmlns:fcu="DA_Assets.FCU">
+              <ui:VisualElement name="Group-481529" style=" position: relative; width: 28px; height: 28px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Group%20481529%204x%20-1104237611.png);" class="style-Group-481529-1104237611" />
+            </fcu:GapContainer>
+          </ui:VisualElement>
+          <ui:VisualElement name="Front" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Red" style=" position: absolute; left: 142px; top: 92px; right: auto; bottom: auto; width: 55px; height: 39px;    overflow: visible;&#xA;" class="style-Dad-736573231" text="Red" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 307px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20-937315491.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+          </ui:VisualElement>
+        </ui:VisualElement>
+      </ui:VisualElement>
+      <ui:VisualElement name="Card-1" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 165px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Component-17" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+          <ui:VisualElement name="Back" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Where" style=" position: absolute; left: 138px; top: 6px; right: auto; bottom: auto; width: 72px; height: 29px;    overflow: visible;&#xA;" class="style-Dad-1058204061" text="Where" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 312px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20691874957.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+            <fcu:GapContainer name="Frame-454" gap-X="10" style="    padding-left: 6px;&#xA;    padding-right: 6px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: flex-end; justify-content: flex-end; position: absolute; left: 4px; top: 44px; right: auto; bottom: auto; width: 336px; height: 177px;    overflow: visible;&#xA;" class="style-Frame-454-772311410" xmlns:fcu="DA_Assets.FCU">
+              <ui:VisualElement name="Group-481529" style=" position: relative; width: 28px; height: 28px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Group%20481529%204x%20-1104237611.png);" class="style-Group-481529-1104237611" />
+            </fcu:GapContainer>
+          </ui:VisualElement>
+          <ui:VisualElement name="Front" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 350px; height: 232px;    overflow: hidden;&#xA;" class="style-Back-1684070531">
+            <ui:Label name="Where" style=" position: absolute; left: 122px; top: 92px; right: auto; bottom: auto; width: 95px; height: 39px;    overflow: visible;&#xA;" class="style-Dad-736573231" text="Where" />
+            <ui:VisualElement name="Arrow-Arrow-Reload-02" style=" position: absolute; left: 307px; top: 9px; right: auto; bottom: auto; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Arrow%20%20%20Arrow_Reload_02%204x%20-937315491.png);" class="style-Arrow-Arrow-Reload-02-691874957" />
+          </ui:VisualElement>
+        </ui:VisualElement>
+      </ui:VisualElement>
+      <ui:VisualElement name="Positive" style=" position: absolute; left: 196px; top: 347px; right: auto; bottom: auto; width: 80px; height: 82px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Positive%204x%20339423559.png);" class="style-Frame-482-1836415433" />
+      <ui:VisualElement name="Negative" style=" position: absolute; left: 52px; top: 347px; right: auto; bottom: auto; width: 80px; height: 82px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Negative%204x%20481975453.png);" class="style-Frame-482-1836415433" />
+    </ui:VisualElement>
+    <fcu:GapContainer name="Frame-512" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: absolute; left: 24px; top: 46px; right: auto; bottom: auto; width: 346px; height: 34px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <fcu:GapContainer name="Navigation-Bar" gap-X="346" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; height: 34px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Arrow-Arrow-Left-LG" style=" position: relative; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Arrow%20%20%20Arrow_Left_LG%204x%20901134237.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+        <fcu:GapContainer name="Tertiary-Small-Button" gap-X="5" style="    padding-left: 12px;&#xA;    padding-right: 12px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 80px; height: 34px;    overflow: hidden;&#xA;" class="style-Tertiary-Small-Button-556627277">
+          <ui:Label name="Button" style=" position: relative; width: 27px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Exit" />
+          <ui:VisualElement name="Menu-Close-SM" style=" position: relative; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Quiz%20Flash%20cards/Menu%20%20%20Close_SM%204x%201032454430.png);" class="style-Arrow-Chevron-Left-1558610420" />
+        </fcu:GapContainer>
+      </fcu:GapContainer>
+    </fcu:GapContainer>
+  </ui:VisualElement>
+</ui:UXML>

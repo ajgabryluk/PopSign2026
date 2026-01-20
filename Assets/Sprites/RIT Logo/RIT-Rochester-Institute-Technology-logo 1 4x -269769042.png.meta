@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 4abc2d3dff21645698212fbb1b24cd41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6029054576031392866
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_0
+  - first:
+      213: -6021605699894232025
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_1
+  - first:
+      213: -3562040677518694898
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_2
+  - first:
+      213: 7117600565708153819
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_3
+  - first:
+      213: 4107563752041589498
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_4
+  - first:
+      213: 3406090904568248010
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_5
+  - first:
+      213: -2912058128950470890
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_6
+  - first:
+      213: -1132611358628502367
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_7
+  - first:
+      213: 6760493513612023577
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_8
+  - first:
+      213: 2459168243355339056
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_9
+  - first:
+      213: 7411734108805928596
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_10
+  - first:
+      213: 4567234170716318097
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_11
+  - first:
+      213: 4850542007525829465
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_12
+  - first:
+      213: -234554957277053653
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_13
+  - first:
+      213: -6960489341889436182
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_14
+  - first:
+      213: -6159560848500041229
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_15
+  - first:
+      213: -6946502380891637316
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_16
+  - first:
+      213: 4556522113471808416
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_17
+  - first:
+      213: -3487935372930346992
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_18
+  - first:
+      213: -7658800763603328266
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_19
+  - first:
+      213: -9173679629328328810
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_20
+  - first:
+      213: -3732976803470452490
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_21
+  - first:
+      213: -8299006922474661357
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_22
+  - first:
+      213: -1132385906483794401
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_23
+  - first:
+      213: -91237442353900487
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_24
+  - first:
+      213: -6149802013013198610
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_25
+  - first:
+      213: -1810427288356287794
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_26
+  - first:
+      213: -4281504782190362632
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_27
+  - first:
+      213: -1124081775663917107
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_28
+  - first:
+      213: 6794154460463510096
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_29
+  - first:
+      213: -2161124229875444762
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_30
+  - first:
+      213: -8441804585255762741
+    second: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 26
+        width: 118
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2646bcf81318ba350800000000000000
+      internalID: 6029054576031392866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 26
+        width: 57
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c36501585fe6ca0800000000000000
+      internalID: -6021605699894232025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 26
+        width: 111
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06a10550e6119ec0800000000000000
+      internalID: -3562040677518694898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_3
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 26
+        width: 6
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3672cf00cc6c260800000000000000
+      internalID: 7117600565708153819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_4
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 93
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaa5bc387ff00930800000000000000
+      internalID: 4107563752041589498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_5
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 93
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6ba77a1add44f20800000000000000
+      internalID: 3406090904568248010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_6
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 93
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6175e9a7f8a4697d0800000000000000
+      internalID: -2912058128950470890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_7
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 93
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4206c58f72840f0800000000000000
+      internalID: -1132611358628502367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_8
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 93
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9175d21380912dd50800000000000000
+      internalID: 6760493513612023577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_9
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 134
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039cd14fc78b02220800000000000000
+      internalID: 2459168243355339056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_10
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 93
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496160527e4cbd660800000000000000
+      internalID: 7411734108805928596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 93
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199629fa743126f30800000000000000
+      internalID: 4567234170716318097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_12
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 92
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95befaea146905340800000000000000
+      internalID: 4850542007525829465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_13
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 92
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2db1335281bebcf0800000000000000
+      internalID: -234554957277053653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_14
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 92
+        width: 71
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5a9c162df576f90800000000000000
+      internalID: -6960489341889436182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_15
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 92
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f950c40b08d48aa0800000000000000
+      internalID: -6159560848500041229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_16
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 93
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb97c8383e0199f90800000000000000
+      internalID: -6946502380891637316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_17
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 93
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a303b088b40c3f30800000000000000
+      internalID: 4556522113471808416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_18
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 92
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01097f8124d589fc0800000000000000
+      internalID: -3487935372930346992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_19
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 93
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2eee7984976b590800000000000000
+      internalID: -7658800763603328266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_20
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 92
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697d5aa3bfa80b080800000000000000
+      internalID: -9173679629328328810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_21
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 92
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8de5a106dc13cc0800000000000000
+      internalID: -3732976803470452490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_22
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 25
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ad36d8c2104dc80800000000000000
+      internalID: -8299006922474661357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_23
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 25
+        width: 24
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eef578405f840f0800000000000000
+      internalID: -1132385906483794401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_24
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 25
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934d742970cdbbef0800000000000000
+      internalID: -91237442353900487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_25
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 25
+        width: 74
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8bd57f6a387aaa0800000000000000
+      internalID: -6149802013013198610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_26
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 25
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca89d929f110e6e0800000000000000
+      internalID: -1810427288356287794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_27
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 25
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff3861c51a0594c0800000000000000
+      internalID: -4281504782190362632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_28
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 25
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7df07a4957660f0800000000000000
+      internalID: -1124081775663917107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_29
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 25
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052301d1c7fa94e50800000000000000
+      internalID: 6794154460463510096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_30
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 14
+        width: 75
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3d8ca86f42202e0800000000000000
+      internalID: -2161124229875444762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RIT-Rochester-Institute-Technology-logo 1 4x -269769042_31
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 15
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc40190d47fa8da80800000000000000
+      internalID: -8441804585255762741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_0: 6029054576031392866
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_1: -6021605699894232025
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_10: 7411734108805928596
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_11: 4567234170716318097
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_12: 4850542007525829465
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_13: -234554957277053653
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_14: -6960489341889436182
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_15: -6159560848500041229
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_16: -6946502380891637316
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_17: 4556522113471808416
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_18: -3487935372930346992
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_19: -7658800763603328266
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_2: -3562040677518694898
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_20: -9173679629328328810
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_21: -3732976803470452490
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_22: -8299006922474661357
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_23: -1132385906483794401
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_24: -91237442353900487
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_25: -6149802013013198610
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_26: -1810427288356287794
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_27: -4281504782190362632
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_28: -1124081775663917107
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_29: 6794154460463510096
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_3: 7117600565708153819
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_30: -2161124229875444762
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_31: -8441804585255762741
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_4: 4107563752041589498
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_5: 3406090904568248010
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_6: -2912058128950470890
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_7: -1132611358628502367
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_8: 6760493513612023577
+      RIT-Rochester-Institute-Technology-logo 1 4x -269769042_9: 2459168243355339056
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

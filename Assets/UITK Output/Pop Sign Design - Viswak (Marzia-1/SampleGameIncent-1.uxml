@@ -1,0 +1,13 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" xmlns:ui="UnityEngine.UIElements">
+  <Style src="PopSignDesignVis_Style_1.uss" />
+  <ui:VisualElement name="Sample-game-Incentive" style=" position: absolute; left: 1773px; top: 830px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: hidden;&#xA;" class="style-Sign-Practice-1691058981">
+    <fcu:GapContainer name="Text" gap-Y="8" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: center; justify-content: flex-start; position: absolute; left: 65px; top: 326px; right: auto; bottom: auto; width: 263px; height: 110px;    overflow: visible;&#xA;" class="style-Sign-Practice-1691058981" xmlns:fcu="DA_Assets.FCU">
+      <ui:Label name="Great-Job-" style=" position: relative; height: 58px; width: 271px;    overflow: visible;&#xA;" class="style-Great-Job-1162742268" text="Great Job!" />
+      <ui:Label name="Now-lets-start-y" style=" position: relative; height: 44px; width: auto; align-self: stretch;    overflow: visible;&#xA;" class="style-Learn-to-sign-an-1791916864" text="Now lets start your journey to learning ASL" />
+    </fcu:GapContainer>
+    <ui:VisualElement name="Time-indicator" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 46px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png);" class="style-Frame-482-1836415433" />
+    <fcu:GapContainer name="Fixed-Length-Button" gap-X="10" style="    padding-left: 116px;&#xA;    padding-right: 116px;&#xA;    padding-top: 16px;&#xA;    padding-bottom: 16px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 25px; top: 730px; right: auto; bottom: auto; width: 343px; height: 68px;    overflow: hidden;&#xA;" class="style-Primary-Medium-Button-1808122131" xmlns:fcu="DA_Assets.FCU">
+      <ui:Label name="Button" style=" position: relative; width: 111px; height: 36px;    overflow: visible;&#xA;" class="style-Button-951496188" text="Continue" />
+    </fcu:GapContainer>
+  </ui:VisualElement>
+</ui:UXML>

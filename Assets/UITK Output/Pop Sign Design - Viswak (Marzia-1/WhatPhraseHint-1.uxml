@@ -1,0 +1,93 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" xmlns:ui="UnityEngine.UIElements">
+  <Style src="PopSignDesignVis_Style_1.uss" />
+  <ui:VisualElement name="What-phrase-Hint" style=" position: absolute; left: 4689px; top: 11295px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: hidden;&#xA;" class="style-Sample-game-Practice-signs-251575614">
+    <ui:VisualElement name="Time-indicator" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 46px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png);" class="style-Frame-482-1836415433" />
+    <ui:Label name="What-is-the-phra" style=" position: absolute; left: 45px; top: 133px; right: auto; bottom: auto; width: 307px; height: 30px;    overflow: visible;&#xA;" class="style-What-is-the-phra-2010367397" text="What is the phrase signed?" />
+    <fcu:GapContainer name="Frame-502" gap-Y="20" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: absolute; left: 23px; top: 209px; right: auto; bottom: auto; width: 347px; height: 240px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <ui:VisualElement name="Group-481528" style=" position: relative; height: 188px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <fcu:GapContainer name="Frame-456" gap-X="10" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: flex-start; justify-content: center; position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 346px; height: 188px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+          <fcu:GapContainer name="Frame-455" gap-Y="10" style="    padding-left: 5px;&#xA;    padding-right: 5px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: column; align-items: center; justify-content: flex-end; position: relative; width: 346px; height: 188px;    overflow: visible;&#xA;" class="style-Frame-455-913457081">
+            <fcu:GapContainer name="Frame-454" gap-X="10" style="    padding-left: 6px;&#xA;    padding-right: 6px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: flex-end; justify-content: flex-end; position: relative; height: 177px; width: 336px;    overflow: visible;&#xA;" class="style-Frame-454-1732573760">
+              <ui:VisualElement name="Group-481529" style=" position: relative; width: 28px; height: 28px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Group%20481529%204x%20-1104237611.png);" class="style-Group-481529-1104237611" />
+            </fcu:GapContainer>
+          </fcu:GapContainer>
+        </fcu:GapContainer>
+      </ui:VisualElement>
+      <fcu:GapContainer name="Frame-457" gap-X="14" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; height: 32px; width: auto; align-self: stretch;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <ui:VisualElement name="Vector" style=" position: relative; width: 29px; height: 19px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Vector%204x%20-366316631.png);" class="style-Vector-366316631" />
+        <ui:VisualElement name="slider" style=" position: relative; width: 265px; height: 32px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/slider%204x%20530877681.png);" class="style-Frame-482-1836415433" />
+        <ui:VisualElement name="Vector" style=" position: relative; width: 25px; height: 28px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Vector%204x%20-865684235.png);" class="style-Vector-366316631" />
+      </fcu:GapContainer>
+    </fcu:GapContainer>
+    <ui:VisualElement name="Frame-521" style=" position: absolute; left: 28px; top: 449px; right: auto; bottom: auto; width: 345px; height: 105px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+      <fcu:GapContainer name="Frame-434" gap-X="0" style="    padding-left: 14px;&#xA;    padding-right: 14px;&#xA;    padding-top: 15px;&#xA;    padding-bottom: 15px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 0px; top: 30px; right: auto; bottom: auto; width: 345px; height: 52px;    overflow: hidden;&#xA;" class="style-Frame-434-271640678" xmlns:fcu="DA_Assets.FCU" />
+    </ui:VisualElement>
+    <fcu:GapContainer name="Frame-522" gap-X="8" style="    padding-left: 14px;&#xA;    padding-right: 14px;&#xA;    padding-top: 6px;&#xA;    padding-bottom: 6px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 40px; top: 490px; right: auto; bottom: auto; width: 62px; height: 32px;    overflow: hidden;&#xA;" class="style-Frame-522-1311775014" xmlns:fcu="DA_Assets.FCU">
+      <ui:Label name="What" style=" position: relative; width: 33px; height: 18px;    overflow: visible;&#xA;" class="style-What-1279676533" text="What" />
+    </fcu:GapContainer>
+    <fcu:GapContainer name="Frame-480" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: absolute; left: 24px; top: 46px; right: auto; bottom: auto; width: 346px; height: 34px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <fcu:GapContainer name="Frame-480" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: relative; height: 34px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+        <fcu:GapContainer name="Frame-480" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: relative; height: 34px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+          <fcu:GapContainer name="Frame-480" gap-Y="15" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: column; align-items: flex-start; justify-content: flex-start; position: relative; height: 34px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+            <fcu:GapContainer name="Navigation-Bar" gap-X="173" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; height: 34px; width: 346px;    overflow: visible;&#xA;" class="style-Frame-482-1836415433">
+              <ui:VisualElement name="Arrow-Arrow-Left-LG" style=" position: relative; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Arrow%20%20%20Arrow_Left_LG%204x%20901134237.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+              <ui:VisualElement name="Frame-541" style=" position: relative; width: 173px; height: 19px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Frame%20541%204x%20-1879328586.png);" class="style-Rectangle-27-1999526268" />
+              <fcu:GapContainer name="Tertiary-Small-Button" gap-X="5" style="    padding-left: 12px;&#xA;    padding-right: 12px;&#xA;    padding-top: 5px;&#xA;    padding-bottom: 5px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 48px; height: 34px;    overflow: hidden;&#xA;" class="style-Tertiary-Small-Button-556627277">
+                <ui:VisualElement name="Environment-Bulb" style=" position: relative; width: 24px; height: 24px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Environment%20%20%20Bulb%204x%20580839814.png);" class="style-Arrow-Chevron-Left-1558610420" />
+              </fcu:GapContainer>
+            </fcu:GapContainer>
+          </fcu:GapContainer>
+        </fcu:GapContainer>
+      </fcu:GapContainer>
+    </fcu:GapContainer>
+    <fcu:GapContainer name="Fixed-Length-Button" gap-X="10" style="    padding-left: 116px;&#xA;    padding-right: 116px;&#xA;    padding-top: 16px;&#xA;    padding-bottom: 16px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 25px; top: 730px; right: auto; bottom: auto; width: 343px; height: 68px;    overflow: hidden;&#xA;" class="style-Fixed-Length-Button-570104537" xmlns:fcu="DA_Assets.FCU">
+      <ui:Label name="Button" style=" position: relative; width: 77px; height: 36px;    overflow: visible;&#xA;" class="style-Button-581173354" text="Check" />
+    </fcu:GapContainer>
+    <fcu:GapContainer name="Frame-525" gap-X="5" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 1px;&#xA;    padding-bottom: 1px;&#xA; flex-direction: row; align-items: flex-start; justify-content: center; position: absolute; left: 28px; top: 554px; right: auto; bottom: auto; width: 342px; height: 97px;    overflow: hidden;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+      <fcu:GapContainer name="Frame-523" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 74px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="Why" style=" position: relative; width: 36px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Why" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-524" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 51px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="Is" style=" position: relative; width: 13px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Is" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-525" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 75px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="Your" style=" position: relative; width: 37px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Your" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-526" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 62px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="My" style=" position: relative; width: 24px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="My" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-527" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 87px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="Name" style=" position: relative; width: 49px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Name" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-528" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 90px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="What-" style=" position: relative; width: 52px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="What?" />
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Frame-530" gap-X="10" style="    padding-left: 19px;&#xA;    padding-right: 19px;&#xA;    padding-top: 9px;&#xA;    padding-bottom: 9px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 99px; height: 42px;    overflow: hidden;&#xA;" class="style-Frame-523-547765714">
+        <ui:Label name="Where-" style=" position: relative; width: 61px; height: 24px;    overflow: visible;&#xA;" class="style-Why-539374606" text="Where?" />
+      </fcu:GapContainer>
+    </fcu:GapContainer>
+    <ui:VisualElement name="Rectangle-6778" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Rectangle%206778%204x%20-920421798.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+    <ui:VisualElement name="Frame-530" style=" position: absolute; left: 13px; top: 275px; right: auto; bottom: auto; width: 368px; height: 301px;    overflow: hidden;&#xA;" class="style-Frame-530-1440751019">
+      <ui:VisualElement name="Frame-529" style=" position: absolute; left: 9px; top: 13px; right: auto; bottom: auto; width: 347px; height: 191px;    overflow: visible;&#xA;" class="style-Frame-529-439216625" />
+      <ui:Label name="English-Gloss" style=" position: absolute; left: 24px; top: 33px; right: auto; bottom: auto; width: 96px; height: 19px;    overflow: visible;&#xA;" class="style-Explore-other-Ca-704072536" text="English Gloss" />
+      <ui:Label name="What-is-your-nam" style=" position: absolute; left: 24px; top: 66px; right: auto; bottom: auto; width: 271px; height: 22px;    overflow: visible;&#xA;" class="style-Instead-of-follo-1945303181" text="What is your name?" />
+      <ui:Label name="ASL-Grammar" style=" position: absolute; left: 24px; top: 109px; right: auto; bottom: auto; width: 102px; height: 19px;    overflow: visible;&#xA;" class="style-Explore-other-Ca-704072536" text="ASL Grammar" />
+      <fcu:GapContainer name="Frame-537" gap-X="2" style="    padding-left: 0px;&#xA;    padding-right: 0px;&#xA;    padding-top: 0px;&#xA;    padding-bottom: 0px;&#xA; flex-direction: row; align-items: center; justify-content: flex-start; position: absolute; left: 23px; top: 142px; right: auto; bottom: auto; width: 318px; height: 30px;    overflow: hidden;&#xA;" class="style-Frame-482-1836415433" xmlns:fcu="DA_Assets.FCU">
+        <fcu:GapContainer name="Frame-534" gap-X="10" style="    padding-left: 8px;&#xA;    padding-right: 8px;&#xA;    padding-top: 4px;&#xA;    padding-bottom: 4px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 51px; height: 30px;    overflow: hidden;&#xA;" class="style-Frame-534-2083662794">
+          <ui:Label name="Your" style=" position: relative; width: 35px; height: 22px;    overflow: visible;&#xA;" class="style-Classifier-1226969261" text="Your" />
+        </fcu:GapContainer>
+        <ui:VisualElement name="Group-481534" style=" position: relative; width: 8px; height: 8px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/What%20phrase%20Hint/Group%20481534%204x%20-636539137.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+        <fcu:GapContainer name="Frame-536" gap-X="10" style="    padding-left: 8px;&#xA;    padding-right: 8px;&#xA;    padding-top: 4px;&#xA;    padding-bottom: 4px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 64px; height: 30px;    overflow: hidden;&#xA;" class="style-Frame-535-793392359">
+          <ui:Label name="Name" style=" position: relative; width: 48px; height: 22px;    overflow: visible;&#xA;" class="style-One-147595249" text="Name" />
+        </fcu:GapContainer>
+        <ui:VisualElement name="Group-481536" style=" position: relative; width: 8px; height: 8px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/What%20phrase%20Hint/Group%20481536%204x%2016021923.png);" class="style-Arrow-Arrow-Left-LG-904275181" />
+        <fcu:GapContainer name="Frame-537" gap-X="10" style="    padding-left: 8px;&#xA;    padding-right: 8px;&#xA;    padding-top: 4px;&#xA;    padding-bottom: 4px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: relative; width: 66px; height: 30px;    overflow: hidden;&#xA;" class="style-Frame-535-793392359">
+          <ui:Label name="What-" style=" position: relative; width: 50px; height: 22px;    overflow: visible;&#xA;" class="style-One-147595249" text="What?" />
+        </fcu:GapContainer>
+      </fcu:GapContainer>
+      <fcu:GapContainer name="Fixed-Length-Button" gap-X="10" style="    padding-left: 116px;&#xA;    padding-right: 116px;&#xA;    padding-top: 16px;&#xA;    padding-bottom: 16px;&#xA; flex-direction: row; align-items: center; justify-content: center; position: absolute; left: 11px; top: 214px; right: auto; bottom: auto; width: 343px; height: 68px;    overflow: hidden;&#xA;" class="style-Fixed-Length-Button-570104537" xmlns:fcu="DA_Assets.FCU">
+        <ui:Label name="Button" style=" position: relative; width: 111px; height: 36px;    overflow: visible;&#xA;" class="style-Button-581173354" text="Continue" />
+      </fcu:GapContainer>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

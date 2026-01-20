@@ -1,0 +1,7 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" xmlns:ui="UnityEngine.UIElements">
+  <Style src="PopSignDesignVis_Style_1.uss" />
+  <ui:VisualElement name="RIT-Logo" style=" position: absolute; left: 1287px; top: -665px; right: auto; bottom: auto; width: 393px; height: 852px;    overflow: hidden;&#xA;" class="style-Sign-Practice-1691058981">
+    <ui:VisualElement name="Time-indicator" style=" position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 393px; height: 46px;    overflow: hidden;&#xA; background-image: url(project://database/Assets/Sprites/Mutual/Time%20indicator%204x%201805044859.png);" class="style-Frame-482-1836415433" />
+    <ui:VisualElement name="RIT-Rochester-Institute-Technolo" style=" position: absolute; left: 77px; top: 383px; right: auto; bottom: auto; width: 240px; height: 43px;    overflow: visible;&#xA; background-image: url(project://database/Assets/Sprites/RIT%20Logo/RIT-Rochester-Institute-Technology-logo%201%204x%20-269769042.png);" class="style-Frame-482-1836415433" />
+  </ui:VisualElement>
+</ui:UXML>

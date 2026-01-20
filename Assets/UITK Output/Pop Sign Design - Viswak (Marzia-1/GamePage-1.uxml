@@ -1,0 +1,4 @@
+<ui:UXML xmlns:uie="UnityEditor.UIElements" xmlns:ui="UnityEngine.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" fcu="DA_Assets.FCU" editor-extension-mode="False">
+    <Style src="project://database/Assets/UITK%20Output/Pop%20Sign%20Design%20-%20Viswak%20(Marzia-1/PopSignDesignVis_Style_1.uss?fileID=7433441132597879392&amp;guid=0e723547c57a04d158d6e5e2c22ebcbc&amp;type=3#PopSignDesignVis_Style_1" />
+    <ui:Label name="Game-page" text="Game page" class="style-Profile-Creation-477834973" style="position: absolute; left: 0; top: 0; right: auto; bottom: auto; width: 241px; height: 58px; overflow: hidden;" />
+</ui:UXML>
